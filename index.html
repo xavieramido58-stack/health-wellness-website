@@ -1,0 +1,2759 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="meta-title">VerdaWell — Evidence-Conscious Health, Nutrition &amp; Wellness</title>
+  <meta id="meta-desc" name="description" content="Discover practical wellness insights, healthy lifestyle tips, nutrition guidance, and carefully researched product reviews to help you make informed decisions." />
+  <link id="canonical-link" rel="canonical" href="https://example.com/" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Google Fonts: Lora (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#1B4332',
+              light: '#2D6A4F',
+              dark: '#122E22'
+            },
+            sage: {
+              light: '#D8E2DC',
+              DEFAULT: '#84A98C',
+              muted: '#E9EFEA'
+            },
+            beige: {
+              DEFAULT: '#F8F6F0',
+              dark: '#EFECE3'
+            },
+            charcoal: '#1F2933',
+            amberAccent: {
+              DEFAULT: '#D4A373',
+              dark: '#B8834F'
+            }
+          },
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Dynamic JSON-LD Structured Data Placeholder -->
+  <script id="json-ld-schema" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "VerdaWell",
+    "description": "Evidence-conscious health, nutrition, and wellness publishing platform."
+  }
+  </script>
+
+  <style>
+    body {
+      background-color: #F8F6F0;
+      color: #1F2933;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .font-editorial {
+      font-family: 'Lora', Georgia, serif;
+    }
+    /* Graceful Image Fallback Styling */
+    .img-fallback {
+      background: linear-gradient(135deg, #D8E2DC 0%, #84A98C 100%);
+      position: relative;
+    }
+    /* Custom Subtle Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8F6F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #84A98C;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #1B4332;
+    }
+    /* Prose styling for articles & legal pages */
+    .editorial-prose h2 {
+      font-size: 1.65rem;
+      line-height: 1.3;
+      font-weight: 700;
+      color: #1B4332;
+      margin-top: 2.25rem;
+      margin-bottom: 0.85rem;
+      scroll-margin-top: 6rem;
+    }
+    .editorial-prose h3 {
+      font-size: 1.25rem;
+      line-height: 1.4;
+      font-weight: 600;
+      color: #1F2933;
+      margin-top: 1.5rem;
+      margin-bottom: 0.65rem;
+      scroll-margin-top: 6rem;
+    }
+    .editorial-prose p {
+      margin-bottom: 1.15rem;
+      line-height: 1.78;
+      color: #334155;
+      font-size: 1.03rem;
+    }
+    .editorial-prose ul, .editorial-prose ol {
+      margin-bottom: 1.25rem;
+      padding-left: 1.4rem;
+      color: #334155;
+    }
+    .editorial-prose ul {
+      list-style-type: disc;
+    }
+    .editorial-prose ol {
+      list-style-type: decimal;
+    }
+    .editorial-prose li {
+      margin-bottom: 0.5rem;
+      line-height: 1.7;
+    }
+    .editorial-prose blockquote {
+      border-left: 4px solid #D4A373;
+      background-color: #FFFFFF;
+      padding: 1rem 1.25rem;
+      border-radius: 0 0.75rem 0.75rem 0;
+      margin: 1.5rem 0;
+      font-style: italic;
+      color: #1F2933;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-sage-light selection:text-forest">
+
+  <!-- Top Affiliate & Medical Transparency Micro-Bar -->
+  <div class="bg-forest text-sage-light text-xs py-2 px-4 border-b border-forest-light/40">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+      <p>
+        <span class="font-semibold text-white">Editorial Transparency:</span> Content is educational only—not medical advice. Some links may earn us a commission at no extra cost to you.
+      </p>
+      <div class="flex items-center gap-4 shrink-0">
+        <a href="#editorial-policy" class="underline hover:text-white transition">Editorial Standards</a>
+        <a href="#affiliate-disclosure" class="underline hover:text-white transition">Affiliate Disclosure</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-sage-light shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo & Name -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-forest flex items-center justify-center text-white shadow-sm group-hover:bg-forest-light transition">
+            <!-- Custom SVG Leaf + Wellness Cross Emblem -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              <path d="M12 7v4m-2-2h4" stroke="#D4A373" stroke-width="2"/>
+            </svg>
+          </div>
+          <div>
+            <span class="brand-name-display font-editorial text-2xl font-bold tracking-tight text-forest block leading-none">VerdaWell</span>
+            <span class="brand-tagline-display text-[11px] uppercase tracking-widest text-slate-500 font-medium block mt-0.5">Science-Conscious Wellness</span>
+          </div>
+        </a>
+
+        <!-- Desktop Primary Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-charcoal" aria-label="Main Navigation">
+          <a href="#home" data-nav="home" class="nav-link hover:text-forest transition py-2">Home</a>
+          <a href="#articles" data-nav="articles" class="nav-link hover:text-forest transition py-2">Articles</a>
+          <a href="#reviews" data-nav="reviews" class="nav-link hover:text-forest transition py-2">Product Reviews</a>
+
+          <!-- Categories Dropdown -->
+          <div class="relative group">
+            <button type="button" class="flex items-center gap-1 hover:text-forest transition py-2 focus:outline-none" aria-haspopup="true">
+              <span>Categories</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 group-hover:text-forest transition"></i>
+            </button>
+            <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <div id="desktop-categories-dropdown" class="bg-white rounded-2xl shadow-xl border border-sage-light p-2 space-y-0.5">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <a href="#about" data-nav="about" class="nav-link hover:text-forest transition py-2">About</a>
+          <a href="#contact" data-nav="contact" class="nav-link hover:text-forest transition py-2">Contact</a>
+        </nav>
+
+        <!-- Action Controls: Search, Site Studio CMS, Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button onclick="openSearchModal()" type="button" aria-label="Search site" class="p-2.5 rounded-xl text-charcoal hover:bg-sage-muted hover:text-forest transition flex items-center gap-2 border border-transparent hover:border-sage-light">
+            <i data-lucide="search" class="w-5 h-5"></i>
+            <span class="hidden md:inline text-xs text-slate-500 font-medium">Search</span>
+          </button>
+
+          <button onclick="openCmsModal()" type="button" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-beige-dark hover:bg-sage-light text-forest font-semibold text-xs sm:text-sm border border-sage-light transition shadow-xs" title="Open Publisher CMS & Affiliate Manager">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-forest"></i>
+            <span class="hidden sm:inline">Site Studio</span>
+          </button>
+
+          <button onclick="toggleMobileMenu()" type="button" aria-label="Open menu" class="lg:hidden p-2.5 rounded-xl text-charcoal hover:bg-sage-muted transition">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-sage-light px-4 pt-3 pb-6 space-y-3 shadow-lg">
+      <div class="grid grid-cols-1 gap-1 text-base font-medium">
+        <a href="#home" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-sage-muted text-charcoal">Home</a>
+        <a href="#articles" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-sage-muted text-charcoal">Wellness Articles</a>
+        <a href="#reviews" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-sage-muted text-charcoal">Product Reviews</a>
+        <a href="#about" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-sage-muted text-charcoal">About Us</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-sage-muted text-charcoal">Contact Us</a>
+      </div>
+      <div class="pt-2 border-t border-sage-light">
+        <p class="px-3 text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Browse Topics</p>
+        <div id="mobile-categories-list" class="grid grid-cols-1 sm:grid-cols-2 gap-1">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumb Bar (Visible on all non-home pages) -->
+  <div id="breadcrumb-bar" class="hidden bg-beige-dark/70 border-b border-sage-light/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+      <nav aria-label="Breadcrumb" class="flex items-center flex-wrap gap-2 text-xs sm:text-sm text-slate-600" id="breadcrumb-content">
+        <!-- Populated dynamically -->
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Dynamic View Container -->
+  <main id="app-root" class="flex-grow">
+    <!-- Rendered dynamically by SPA router -->
+  </main>
+
+  <!-- Global Notification Toast (Replaces alert/confirm) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Comprehensive Trust-Centered Footer -->
+  <footer class="bg-forest text-sage-light mt-20 border-t border-forest-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-forest-light/60">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <a href="#home" class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <span class="brand-name-display font-editorial text-2xl font-bold text-white">VerdaWell</span>
+          </a>
+          <p class="text-sm text-sage-light/90 leading-relaxed">
+            An independent digital publication dedicated to clear, science-conscious health education, balanced nutrition habits, active living, and transparent wellness product evaluations.
+          </p>
+          <div class="pt-2 flex items-center gap-3">
+            <a href="#contact" aria-label="Email Contact" class="w-9 h-9 rounded-full bg-white/10 hover:bg-amberAccent hover:text-forest flex items-center justify-center transition">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+            <a href="#articles" aria-label="RSS / Articles Feed" class="w-9 h-9 rounded-full bg-white/10 hover:bg-amberAccent hover:text-forest flex items-center justify-center transition">
+              <i data-lucide="rss" class="w-4 h-4"></i>
+            </a>
+            <button onclick="openCmsModal('seo')" type="button" aria-label="XML Sitemap" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-xs font-medium text-white transition">
+              XML Sitemap
+            </button>
+          </div>
+        </div>
+
+        <!-- Wellness Topics -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="font-editorial text-white font-semibold text-base">Wellness Topics</h3>
+          <ul id="footer-categories-list" class="space-y-2 text-sm">
+            <!-- Populated by JS -->
+          </ul>
+        </div>
+
+        <!-- Editorial & Trust -->
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="font-editorial text-white font-semibold text-base">Our Standards</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+            <li><a href="#editorial-policy" class="hover:text-white transition">Editorial Policy</a></li>
+            <li><a href="#reviews" class="hover:text-white transition">Product Reviews</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal & Disclosures -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="font-editorial text-white font-semibold text-base">Disclosures &amp; Legal</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#medical-disclaimer" class="hover:text-white transition">Medical Disclaimer</a></li>
+            <li><a href="#affiliate-disclosure" class="hover:text-white transition">Affiliate Disclosure</a></li>
+            <li><a href="#privacy-policy" class="hover:text-white transition">Privacy Policy</a></li>
+            <li><a href="#terms" class="hover:text-white transition">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Medical Disclaimer & Copyright Bottom Bar -->
+      <div class="pt-8 space-y-4 text-xs text-sage-light/80 leading-relaxed">
+        <p class="p-4 rounded-xl bg-forest-dark/70 border border-forest-light/40">
+          <strong class="text-white">Medical &amp; Health Disclaimer:</strong> The articles, guides, and product reviews published on <span class="brand-name-display">VerdaWell</span> are provided strictly for educational and informational purposes. Content is not intended as a substitute for professional medical advice, diagnosis, or treatment. Always seek the guidance of your physician or other qualified healthcare provider before starting any new diet, exercise routine, or dietary supplement.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pt-2">
+          <p>&copy; <span id="copyright-year">2026</span> <span class="brand-name-display">VerdaWell</span>. All rights reserved.</p>
+          <p>Built for transparent health education &amp; reader-first product research.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIVE SEARCH OVERLAY MODAL -->
+  <div id="search-modal" class="hidden fixed inset-0 z-50 bg-charcoal/60 backdrop-blur-xs flex items-start justify-center pt-16 sm:pt-24 px-4" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-sage-light overflow-hidden">
+      <div class="p-4 border-b border-sage-light flex items-center gap-3">
+        <i data-lucide="search" class="w-5 h-5 text-forest shrink-0"></i>
+        <input id="global-search-input" type="text" placeholder="Search wellness articles, nutrition guides, product reviews..." class="w-full text-base text-charcoal placeholder-slate-400 focus:outline-none" oninput="handleGlobalSearch(this.value)" />
+        <button onclick="closeSearchModal()" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-charcoal hover:bg-beige transition" aria-label="Close search">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="global-search-results" class="max-h-96 overflow-y-auto p-4 space-y-3 bg-beige/40">
+        <p class="text-sm text-slate-500 text-center py-6">Start typing to search across all published guides, categories, and product reviews.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SITE STUDIO / PUBLISHER CMS MODAL -->
+  <div id="cms-modal" class="hidden fixed inset-0 z-50 bg-charcoal/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="cms-modal-title">
+    <div class="bg-white w-full max-w-5xl max-h-[92vh] rounded-2xl shadow-2xl border border-sage-light flex flex-col overflow-hidden">
+      <!-- CMS Header -->
+      <div class="bg-forest text-white px-6 py-4 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center">
+            <i data-lucide="layout-dashboard" class="w-5 h-5 text-amberAccent"></i>
+          </div>
+          <div>
+            <h2 id="cms-modal-title" class="font-editorial text-lg sm:text-xl font-bold leading-tight">Publisher CMS &amp; Affiliate Studio</h2>
+            <p class="text-xs text-sage-light">Customize brand settings, publish articles, configure affiliate URLs &amp; export SEO files</p>
+          </div>
+        </div>
+        <button onclick="closeCmsModal()" type="button" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition" aria-label="Close Site Studio">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- CMS Tabs -->
+      <div class="bg-beige border-b border-sage-light px-4 sm:px-6 flex overflow-x-auto gap-2 shrink-0">
+        <button onclick="switchCmsTab('brand')" data-cms-tab="brand" class="cms-tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-forest text-forest whitespace-nowrap">1. Brand &amp; Newsletter</button>
+        <button onclick="switchCmsTab('articles')" data-cms-tab="articles" class="cms-tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-transparent text-slate-600 hover:text-forest whitespace-nowrap">2. Publish Article</button>
+        <button onclick="switchCmsTab('affiliates')" data-cms-tab="affiliates" class="cms-tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-transparent text-slate-600 hover:text-forest whitespace-nowrap">3. Affiliate Products</button>
+        <button onclick="switchCmsTab('seo')" data-cms-tab="seo" class="cms-tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-transparent text-slate-600 hover:text-forest whitespace-nowrap">4. SEO, Sitemap &amp; Robots</button>
+      </div>
+
+      <!-- CMS Body -->
+      <div id="cms-tab-content" class="p-6 overflow-y-auto flex-grow bg-white">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN APPLICATION SCRIPT -->
+  <script>
+    /*************************************************************************
+     * 1. INITIAL DATA STORE (Science-Conscious, Zero Fabricated Claims)
+     *************************************************************************/
+    const CATEGORIES = [
+      {
+        id: 'nutrition',
+        name: 'Nutrition & Healthy Eating',
+        shortName: 'Nutrition',
+        icon: 'salad',
+        description: 'Whole-food meal strategies, macronutrient balance, dietary fiber, and practical grocery guidance.',
+        image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 'fitness',
+        name: 'Fitness & Active Living',
+        shortName: 'Fitness',
+        icon: 'activity',
+        description: 'Sustainable strength training, cardiovascular conditioning, mobility routines, and daily movement.',
+        image: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 'weight-management',
+        name: 'Weight Management',
+        shortName: 'Weight Balance',
+        icon: 'scale',
+        description: 'Evidence-informed approaches to metabolic health, satiety, portion awareness, and sustainable habits.',
+        image: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 'supplements',
+        name: 'Supplements & Wellness',
+        shortName: 'Supplements',
+        icon: 'pill',
+        description: 'Objective breakdowns of vitamins, minerals, third-party testing standards, and ingredient research.',
+        image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 'healthy-aging',
+        name: 'Healthy Aging',
+        shortName: 'Healthy Aging',
+        icon: 'sun',
+        description: 'Bone density support, cognitive vitality, joint care, and preventive lifestyle habits across decades.',
+        image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 'mental-wellness',
+        name: 'Mental Wellness',
+        shortName: 'Mental Wellness',
+        icon: 'brain',
+        description: 'Stress resilience, restorative sleep hygiene, mindfulness practices, and nervous system recovery.',
+        image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 'natural-lifestyle',
+        name: 'Natural Health & Lifestyle',
+        shortName: 'Natural Living',
+        icon: 'leaf',
+        description: 'Non-toxic home environments, hydration routines, circadian light exposure, and daily rituals.',
+        image: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=900&q=80'
+      }
+    ];
+
+    const DEFAULT_ARTICLES = [
+      {
+        id: 'foundations-of-balanced-nutrition-plate',
+        slug: 'foundations-of-balanced-nutrition-plate',
+        templateType: 'Nutrition Article',
+        categoryId: 'nutrition',
+        title: 'Building a Balanced Daily Plate: Practical Principles of Whole-Food Nutrition',
+        excerpt: 'Learn how combining colorful vegetables, quality protein sources, healthy fats, and high-fiber carbohydrates supports steady energy and satiety without restrictive dieting.',
+        featuredImage: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80',
+        imageAlt: 'Fresh bowl of leafy greens, roasted vegetables, grains, and healthy fats on a wooden table',
+        author: {
+          name: 'Claire Bennett, M.A.',
+          role: 'Senior Health & Nutrition Writer (Non-Clinical Researcher)',
+          bio: 'Claire translates peer-reviewed nutritional epidemiology and public health dietary guidelines into practical, everyday kitchen habits. She does not provide clinical medical care.'
+        },
+        publishedDate: '2026-10-12',
+        updatedDate: '2026-12-02',
+        readTime: '7 min read',
+        contentHtml: `
+          <p>Sustainable nutrition rarely comes from rigid meal plans or eliminating entire food groups. Public health organizations—including the World Health Organization (WHO) and national dietary advisory committees—consistently emphasize overall dietary patterns built around minimally processed whole foods.</p>
+
+          <h2 id="core-components">The Four Core Components of a Balanced Meal</h2>
+          <p>Structuring meals visually using the balanced plate framework helps regulate post-meal blood glucose responses and promotes natural fullness without obsessive calorie counting.</p>
+
+          <h3 id="non-starchy-vegetables">1. Half the Plate: Non-Starchy Vegetables &amp; Fruits</h3>
+          <p>Leafy greens, cruciferous vegetables (broccoli, cauliflower, Brussels sprouts), bell peppers, and berries provide essential micronutrients, potassium, polyphenols, and insoluble dietary fiber with low energy density.</p>
+
+          <h3 id="quality-proteins">2. One Quarter: Quality Protein Sources</h3>
+          <p>Adequate protein supports muscle protein synthesis, immune function, and satiety hormones. Rotate between plant-forward options (lentils, chickpeas, tofu, tempeh, edamame) and lean animal proteins (wild-caught fish, pasture-raised eggs, poultry, plain Greek yogurt).</p>
+
+          <h3 id="complex-carbohydrates">3. One Quarter: Fiber-Rich Complex Carbohydrates</h3>
+          <p>Whole grains such as oats, quinoa, brown rice, barley, and starchy root vegetables digest more slowly than refined grains, supplying steady fuel for physical activity and brain function.</p>
+
+          <h2 id="healthy-fats">Incorporating Beneficial Dietary Fats</h2>
+          <p>Fat-soluble vitamins (Vitamins A, D, E, and K) require dietary lipids for absorption. Adding a modest serving of extra-virgin olive oil, avocados, walnuts, chia seeds, or flaxseeds enhances both nutrient bioavailability and meal satisfaction.</p>
+
+          <blockquote>"Consistency across 80 to 90 percent of your weekly meals matters far more for long-term well-being than perfection at any single sitting."</blockquote>
+
+          <h2 id="practical-hydration">Smart Hydration Alongside Meals</h2>
+          <p>Replacing sugar-sweetened beverages with plain water, sparkling water with citrus, or unsweetened herbal teas significantly reduces added sugar intake while supporting normal digestion and circulation.</p>
+        `,
+        faqs: [
+          {
+            q: 'Do I need to weigh every gram of food to eat healthily?',
+            a: 'For most adults pursuing general wellness, visual portion guides (such as filling half the plate with vegetables and a palm-sized portion of protein) are sustainable and effective without requiring food scales.'
+          },
+          {
+            q: 'Are frozen vegetables as nutritious as fresh produce?',
+            a: 'Yes. Frozen vegetables are typically harvested at peak ripeness and flash-frozen within hours, retaining comparable levels of vitamins, minerals, and fiber.'
+          }
+        ],
+        references: [
+          { label: 'World Health Organization (WHO) — Healthy Diet Fact Sheet', url: 'https://www.who.int/news-room/fact-sheets/detail/healthy-diet' },
+          { label: 'Harvard T.H. Chan School of Public Health — Healthy Eating Plate', url: 'https://www.hsph.harvard.edu/nutritionsource/healthy-eating-plate/' }
+        ]
+      },
+      {
+        id: 'sustainable-weekly-movement-guide',
+        slug: 'sustainable-weekly-movement-guide',
+        templateType: 'Fitness & Lifestyle Article',
+        categoryId: 'fitness',
+        title: 'How to Build a Sustainable Weekly Movement Routine for Longevity & Energy',
+        excerpt: 'A practical framework combining aerobic conditioning, resistance training, and daily low-intensity movement aligned with global physical activity guidelines.',
+        featuredImage: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=80',
+        imageAlt: 'Person performing mobility and strength exercises on a mat in natural morning light',
+        author: {
+          name: 'Marcus Vance, B.S.',
+          role: 'Exercise Science & Lifestyle Editor',
+          bio: 'Marcus holds a degree in Kinesiology and writes about accessible strength conditioning, desk-worker mobility, and habit formation.'
+        },
+        publishedDate: '2026-10-28',
+        updatedDate: '2026-11-30',
+        readTime: '6 min read',
+        contentHtml: `
+          <p>Physical activity is one of the most reliable predictors of healthy aging, cardiovascular resilience, and mood regulation. Yet many adults abandon overly intense workout programs within weeks because they fail to match their current recovery capacity or schedule.</p>
+
+          <h2 id="activity-benchmarks">Understanding Evidence-Based Activity Benchmarks</h2>
+          <p>According to the Centers for Disease Control and Prevention (CDC) and WHO guidelines, adults benefit substantially from accumulating at least 150 minutes of moderate-intensity aerobic activity per week alongside two or more days of muscle-strengthening exercises.</p>
+
+          <h2 id="three-pillars">The Three Pillars of a Balanced Week</h2>
+          <h3 id="aerobic-base">1. Zone 2 &amp; Moderate Aerobic Movement</h3>
+          <p>Brisk walking, cycling, swimming, or hiking at a pace where you can still hold a conversation builds mitochondrial efficiency and heart health without exhausting your central nervous system.</p>
+
+          <h3 id="resistance-training">2. Full-Body Resistance Training (2–3x Weekly)</h3>
+          <p>Preserving lean muscle mass becomes increasingly vital after age 30. Focus on fundamental movement patterns: squats or lunges, hip hinges, horizontal and vertical pushes, and pulls using body weight, resistance bands, or free weights.</p>
+
+          <h3 id="neat-movement">3. Non-Exercise Activity Thermogenesis (NEAT)</h3>
+          <p>Structured workouts account for only a small fraction of waking hours. Taking 5-minute walking breaks every hour, using stairs, and stretching in the evening meaningfully counteracts prolonged sitting.</p>
+        `,
+        faqs: [
+          {
+            q: 'Is 30 minutes of brisk walking every day enough to make a difference?',
+            a: 'Yes. Thirty minutes of brisk walking five days a week meets the 150-minute moderate aerobic activity threshold associated with improved cardiovascular and metabolic markers.'
+          },
+          {
+            q: 'Should I do cardio or strength training first?',
+            a: 'If your primary goal is building strength or mastering form, perform resistance exercises first while fresh. For general fitness, either order works well.'
+          }
+        ],
+        references: [
+          { label: 'CDC — Physical Activity Guidelines for Adults', url: 'https://www.cdc.gov/physical-activity-basics/guidelines/adults.html' }
+        ]
+      },
+      {
+        id: 'evidence-based-sleep-hygiene-guide',
+        slug: 'evidence-based-sleep-hygiene-guide',
+        templateType: 'Health & Wellness Guide',
+        categoryId: 'mental-wellness',
+        title: 'Restorative Sleep Architecture: 7 Science-Backed Habits for Deeper Rest',
+        excerpt: 'Explore how circadian light exposure, bedroom temperature, evening wind-down cues, and caffeine timing influence sleep quality and daytime focus.',
+        featuredImage: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=80',
+        imageAlt: 'Calm bedroom and morning meditation space bathed in soft warm light',
+        author: {
+          name: 'Elena Rostova',
+          role: 'Wellness Research Writer',
+          bio: 'Elena covers circadian biology, stress management, and behavioral habit design for VerdaWell.'
+        },
+        publishedDate: '2026-11-05',
+        updatedDate: '2026-12-08',
+        readTime: '8 min read',
+        contentHtml: `
+          <p>Quality sleep is the physiological foundation upon which nutrition and exercise depend. During deep non-REM and REM sleep cycles, the brain clears metabolic byproducts, consolidates memory, and regulates appetite and stress hormones.</p>
+
+          <h2 id="circadian-anchoring">1. Anchor Your Circadian Rhythm with Morning Light</h2>
+          <p>Viewing natural outdoor sunlight within 30 to 60 minutes of waking triggers a healthy morning cortisol pulse and sets a biological timer for melatonin release roughly 14 to 16 hours later.</p>
+
+          <h2 id="caffeine-cutoff">2. Respect Caffeine Half-Life</h2>
+          <p>Caffeine has an average half-life of 5 to 7 hours. Even if you fall asleep easily after an afternoon espresso, residual caffeine can reduce slow-wave deep sleep duration. Establishing a cutoff 8 to 10 hours before bedtime protects sleep depth.</p>
+
+          <h2 id="thermal-environment">3. Cool, Dark, and Quiet Bedroom Design</h2>
+          <p>Core body temperature naturally drops by about 1°C (1.8°F) to initiate sleep. Keeping the bedroom between 18°C and 20°C (65°F–68°F) and minimizing blue-spectrum light in the final hour before bed supports smooth sleep onset.</p>
+        `,
+        faqs: [
+          {
+            q: 'How many hours of sleep do most adults need?',
+            a: 'The American Academy of Sleep Medicine and Sleep Research Society recommend 7 or more hours of sleep per night on a regular basis for adults aged 18–60.'
+          }
+        ],
+        references: [
+          { label: 'NIH National Heart, Lung, and Blood Institute — Healthy Sleep', url: 'https://www.nhlbi.nih.gov/health/sleep' }
+        ]
+      },
+      {
+        id: 'how-to-evaluate-dietary-supplements',
+        slug: 'how-to-evaluate-dietary-supplements',
+        templateType: 'Supplement Review',
+        categoryId: 'supplements',
+        title: 'How to Evaluate Dietary Supplements Safely: Third-Party Testing & Label Literacy',
+        excerpt: 'Before buying any vitamin, mineral, or herbal formula, learn how to read Supplement Facts panels, spot proprietary blends, and verify independent quality seals.',
+        featuredImage: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80',
+        imageAlt: 'Glass supplement jars and natural herbs arranged neatly on a clean counter',
+        author: {
+          name: 'Claire Bennett, M.A.',
+          role: 'Senior Health & Nutrition Writer (Non-Clinical Researcher)',
+          bio: 'Claire translates peer-reviewed nutritional epidemiology and public health dietary guidelines into practical, everyday kitchen habits.'
+        },
+        publishedDate: '2026-11-14',
+        updatedDate: '2026-12-10',
+        readTime: '7 min read',
+        contentHtml: `
+          <p>In many countries, including the United States, dietary supplements are regulated differently from prescription medications—meaning manufacturers do not need pre-market approval for efficacy before selling a product. Informed consumers must therefore know how to evaluate quality independently.</p>
+
+          <h2 id="third-party-certifications">Look for Independent Third-Party Testing</h2>
+          <p>Reputable supplement brands voluntarily submit batches to independent laboratories to verify purity, potency, and absence of heavy metals or microbial contaminants. Look for seals from organizations such as USP (U.S. Pharmacopeia), NSF International, or ConsumerLab.</p>
+
+          <h2 id="avoid-proprietary-blends">Avoid Opaque "Proprietary Blends"</h2>
+          <p>A transparent Supplement Facts label lists the exact milligram or microgram dose of every active ingredient as well as its specific chemical form (for example, magnesium glycinate versus magnesium oxide).</p>
+
+          <h2 id="consult-pharmacist">Check for Medication Interactions</h2>
+          <p>Even natural botanicals and minerals can interact with prescription drugs or affect lab test results. Always review your supplement list with a physician or licensed pharmacist.</p>
+        `,
+        faqs: [
+          {
+            q: 'Can supplements replace a balanced diet?',
+            a: 'No. Supplements are intended to fill verified nutritional gaps—not replace whole foods, which contain complex matrices of fiber, phytonutrients, and cofactors.'
+          }
+        ],
+        references: [
+          { label: 'NIH Office of Dietary Supplements — Fact Sheets', url: 'https://ods.od.nih.gov/factsheets/list-all/' }
+        ]
+      },
+      {
+        id: 'magnesium-forms-comparison-guide',
+        slug: 'magnesium-forms-comparison-guide',
+        templateType: 'Product Comparison',
+        categoryId: 'supplements',
+        title: 'Magnesium Glycinate vs. Citrate vs. Oxide: Comparing Common Forms & Uses',
+        excerpt: 'An objective comparison of bioavailability, digestive tolerance, and common applications across the most widely sold magnesium supplement forms.',
+        featuredImage: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&q=80',
+        imageAlt: 'Calm evening tea and mineral wellness setup on natural linen',
+        author: {
+          name: 'Claire Bennett, M.A.',
+          role: 'Senior Health & Nutrition Writer (Non-Clinical Researcher)',
+          bio: 'Claire translates peer-reviewed nutritional epidemiology and public health dietary guidelines into practical, everyday kitchen habits.'
+        },
+        publishedDate: '2026-11-22',
+        updatedDate: '2026-12-11',
+        readTime: '6 min read',
+        contentHtml: `
+          <p>Magnesium participates in over 300 enzymatic reactions in the human body, supporting nerve signaling, muscle relaxation, energy metabolism, and bone structure. While leafy greens, nuts, seeds, and legumes are primary dietary sources, many adults research supplemental forms.</p>
+
+          <h2 id="comparing-forms">Key Differences Between Magnesium Compounds</h2>
+          <h3 id="magnesium-glycinate">Magnesium Glycinate (Bisglycinate)</h3>
+          <p>Bound to the amino acid glycine, this chelated form is widely favored for gentle digestive tolerance and is commonly chosen by individuals seeking evening relaxation support.</p>
+
+          <h3 id="magnesium-citrate">Magnesium Citrate</h3>
+          <p>Bound to citric acid, magnesium citrate exhibits good solubility and bioavailability. Because it draws water into the intestines in higher doses, it is frequently used when mild digestive regularity support is also desired.</p>
+
+          <h3 id="magnesium-oxide">Magnesium Oxide</h3>
+          <p>Contains a high percentage of elemental magnesium by weight in a small capsule, though clinical studies indicate lower fractional intestinal absorption compared to organic chelated forms.</p>
+        `,
+        faqs: [
+          {
+            q: 'What is the daily Recommended Dietary Allowance (RDA) for magnesium?',
+            a: 'According to the NIH Office of Dietary Supplements, the adult RDA is 400–420 mg/day for men and 310–320 mg/day for women from food and supplements combined.'
+          }
+        ],
+        references: [
+          { label: 'NIH Office of Dietary Supplements — Magnesium Fact Sheet for Consumers', url: 'https://ods.od.nih.gov/factsheets/Magnesium-Consumer/' }
+        ]
+      },
+      {
+        id: 'healthy-aging-mobility-bone-strength-faq',
+        slug: 'healthy-aging-mobility-bone-strength-faq',
+        templateType: 'Frequently Asked Questions',
+        categoryId: 'healthy-aging',
+        title: 'Healthy Aging Q&A: Protecting Bone Density, Joint Mobility & Metabolic Vitality',
+        excerpt: 'Answers to the most common questions adults ask about maintaining strength, balance, cognitive sharpness, and nutrient absorption in their 40s, 50s, and beyond.',
+        featuredImage: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80',
+        imageAlt: 'Active adult practicing outdoor yoga and balance posture in nature',
+        author: {
+          name: 'Marcus Vance, B.S.',
+          role: 'Exercise Science & Lifestyle Editor',
+          bio: 'Marcus holds a degree in Kinesiology and writes about accessible strength conditioning, desk-worker mobility, and habit formation.'
+        },
+        publishedDate: '2026-12-01',
+        updatedDate: '2026-12-14',
+        readTime: '6 min read',
+        contentHtml: `
+          <p>Healthy aging is shaped less by genetics alone and more by cumulative daily inputs—resistance loading, protein adequacy, social engagement, restorative sleep, and preventive screenings.</p>
+
+          <h2 id="bone-density-question">How Does Strength Training Support Bone Density?</h2>
+          <p>Bone is living tissue that adapts to mechanical load. Weight-bearing activities and progressive resistance exercises stimulate osteoblast activity, helping slow age-related bone mineral loss.</p>
+
+          <h2 id="protein-needs-aging">Do Protein Requirements Change with Age?</h2>
+          <p>Research in gerontology suggests older adults often experience mild anabolic resistance, meaning distributing 25–35 grams of high-quality protein evenly across meals can help preserve lean muscle mass.</p>
+        `,
+        faqs: [
+          {
+            q: 'Is it ever too late to begin resistance training?',
+            a: 'Never. Controlled studies demonstrate meaningful improvements in muscle strength, gait speed, and balance even among adults starting resistance training in their 70s and 80s.'
+          }
+        ],
+        references: [
+          { label: 'National Institute on Aging (NIA) — Exercise and Physical Activity', url: 'https://www.nia.nih.gov/health/exercise-and-physical-activity' }
+        ]
+      }
+    ];
+
+    const DEFAULT_REVIEWS = [
+      {
+        id: 'broad-spectrum-magnesium-complex-review',
+        slug: 'broad-spectrum-magnesium-complex-review',
+        categoryId: 'supplements',
+        productName: '[Brand / Product Name] — Chelated Magnesium Glycinate Complex',
+        shortOverview: 'An editorial evaluation template for a chelated magnesium supplement designed to support daily mineral intake, evening relaxation, and gentle digestive tolerance.',
+        image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=900&q=80',
+        imageAlt: 'Supplement bottle on natural stone surface',
+        priceDisplay: '[Insert Verified Price, e.g., $28.00 / 60 Capsules]',
+        refundPolicy: '[Insert Verified Manufacturer Return Policy, e.g., 30-day unopened return window]',
+        affiliateUrl: '',
+        ctaLabel: 'Check Official Product Page',
+        lastUpdated: '2026-12-12',
+        verifiedSpecs: [
+          'Form: [Verify on label — e.g., Magnesium Bisglycinate Chelate]',
+          'Serving Size: [Verify on Supplement Facts panel]',
+          'Third-Party Testing: [Verify COA / NSF / USP status before publishing]',
+          'Dietary Notes: [Verify allergen & capsule material details]'
+        ],
+        whatItIs: 'This product is an oral dietary supplement formulated to supply elemental magnesium bound to organic amino acid carriers. Unlike laxative-grade magnesium salts, chelated forms are typically positioned for daily nutritional maintenance.',
+        whoMayBeInterested: 'Adults looking to bridge dietary magnesium gaps identified with their healthcare provider, or individuals seeking a non-habit-forming evening mineral supplement without added sugars or artificial dyes.',
+        manufacturerPresentation: 'According to the manufacturer’s official product documentation, this formula emphasizes high absorption and stomach comfort without common fillers. Readers should verify current batch labels directly on the official website prior to purchase.',
+        scientificEvidence: 'Magnesium is an essential cofactor in neuromuscular transmission and energy metabolism (NIH ODS). While randomized trials support magnesium’s role in correcting insufficiency and supporting normal muscle/nerve function, individual responses vary and supplements do not diagnose, treat, or cure sleep disorders or medical conditions.',
+        pros: [
+          'Uses a chelated mineral form generally recognized for gentle GI tolerance',
+          'Transparent per-serving elemental dosage listing (verify current label)',
+          'Free from unnecessary synthetic colorants (confirm on current packaging)'
+        ],
+        cons: [
+          'Requires taking multiple capsules to reach a full elemental serving',
+          'Not suitable for individuals with impaired kidney function without physician supervision',
+          'Pricing and availability should be verified directly on the merchant site'
+        ],
+        faqs: [
+          {
+            q: 'When do people typically take magnesium glycinate?',
+            a: 'Many adults prefer taking chelated magnesium 30 to 60 minutes before bedtime with a glass of water, though timing can be split between morning and evening meals.'
+          },
+          {
+            q: 'Can this be taken alongside a multivitamin?',
+            a: 'Check the total elemental magnesium across all supplements so combined supplemental intake stays within tolerable upper intake levels (350 mg/day from supplements for adults unless otherwise directed by a physician).'
+          }
+        ]
+      },
+      {
+        id: 'daily-whole-food-greens-fiber-blend-review',
+        slug: 'daily-whole-food-greens-fiber-blend-review',
+        categoryId: 'nutrition',
+        productName: '[Brand / Product Name] — Organic Greens & Prebiotic Fiber Powder',
+        shortOverview: 'A structured, objective review of a powdered greens and soluble fiber blend aimed at busy adults seeking convenient phytonutrient and digestive support.',
+        image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80',
+        imageAlt: 'Green smoothie bowl and whole leafy vegetables',
+        priceDisplay: '[Insert Verified Price, e.g., $44.00 / 30 Servings]',
+        refundPolicy: '[Insert Verified Return Policy]',
+        affiliateUrl: '',
+        ctaLabel: 'View Manufacturer Details',
+        lastUpdated: '2026-12-10',
+        verifiedSpecs: [
+          'Format: [Verify scoop weight & servings per container]',
+          'Key Ingredients: [Insert verified ingredients from current label]',
+          'Sweetener Type: [Verify unsweetened vs. stevia/monk fruit]',
+          'Heavy Metal Testing: [Confirm Certificate of Analysis availability]'
+        ],
+        whatItIs: 'A dehydrated botanical and prebiotic fiber powder mixed into cold water or smoothies to complement—not replace—fresh whole vegetables and fruits.',
+        whoMayBeInterested: 'Travelers, busy professionals, and adults who struggle to consistently reach daily vegetable and dietary fiber targets during hectic weeks.',
+        manufacturerPresentation: 'Presented by its maker as a convenient daily nutritional insurance scoop featuring dehydrated leafy greens, prebiotic fibers, and natural flavorings.',
+        scientificEvidence: 'Dietary fiber and plant polyphenols support gut microbiome diversity and normal bowel regularity. However, drying and powdering vegetables reduces intact structural fiber compared to eating whole fresh produce; supplements should remain secondary to whole foods.',
+        pros: [
+          'Convenient travel-friendly format when fresh produce is limited',
+          'Provides concentrated botanical antioxidants and soluble prebiotic fiber',
+          'Quick mixing into water or morning smoothies'
+        ],
+        cons: [
+          'Higher cost per serving than purchasing fresh or frozen vegetables',
+          'Earthy botanical flavor profile may not appeal to all palates',
+          'Gradual introduction is recommended to minimize temporary bloating from fiber'
+        ],
+        faqs: [
+          {
+            q: 'Does a greens powder replace eating vegetables?',
+            a: 'No. Whole vegetables supply intact water volume, chewing satiety, and diverse insoluble fibers that powders cannot fully replicate.'
+          }
+        ]
+      },
+      {
+        id: 'ergonomic-cervical-support-pillow-review',
+        slug: 'ergonomic-cervical-support-pillow-review',
+        categoryId: 'mental-wellness',
+        productName: '[Brand / Product Name] — Contour Cervical & Sleep Alignment Pillow',
+        shortOverview: 'An unbiased buyer’s evaluation of an ergonomic memory-foam contour pillow engineered to support neutral neck alignment for side and back sleepers.',
+        image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80',
+        imageAlt: 'Minimalist serene sleeping environment with neutral bedding',
+        priceDisplay: '[Insert Verified Price, e.g., $69.00]',
+        refundPolicy: '[Insert Verified Trial / Return Policy]',
+        affiliateUrl: '',
+        ctaLabel: 'Check Current Price & Sizing',
+        lastUpdated: '2026-12-09',
+        verifiedSpecs: [
+          'Core Material: [Verify foam density & CertiPUR-US certification]',
+          'Loft Options: [Verify height dimensions in inches/cm]',
+          'Cover Fabric: [Verify breathable cotton/bamboo blend & washability]',
+          'Sleep Positions: [Back & Side Sleepers]'
+        ],
+        whatItIs: 'A contoured orthopedic-style sleep pillow featuring dual loft heights and a central neck cradle designed to keep the cervical spine level during rest.',
+        whoMayBeInterested: 'Side and back sleepers who wake up with pillow-related stiffness or whose standard pillows flatten prematurely overnight.',
+        manufacturerPresentation: 'Marketed as a breathable, pressure-relieving ergonomic pillow with removable washable cover and dual-height edges for customized shoulder clearance.',
+        scientificEvidence: 'Ergonomic sleep studies indicate that maintaining neutral cervical alignment reduces mechanical strain on neck musculature during prolonged sleep, though individual comfort depends heavily on mattress firmness and shoulder width.',
+        pros: [
+          'Dual-loft contour accommodates different shoulder widths',
+          'Removable, machine-washable breathable outer cover',
+          'Retains shape significantly longer than traditional polyester fill'
+        ],
+        cons: [
+          'Typically requires a 3-to-7 night adjustment period',
+          'Not ideal for strict stomach sleepers who require ultra-low loft',
+          'Initial foam scent may require 24 hours of airing out'
+        ],
+        faqs: [
+          {
+            q: 'How do I choose the right pillow loft?',
+            a: 'Side sleepers with broader shoulders generally require a higher loft (4.5–5.5 inches) to bridge the gap between ear and mattress, whereas back sleepers usually prefer lower loft (3.5–4 inches).'
+          }
+        ]
+      }
+    ];
+
+    const DEFAULT_CONFIG = {
+      brandName: 'VerdaWell',
+      tagline: 'Science-Conscious Wellness',
+      siteDomain: 'https://verdawell-example.com',
+      newsletterActionUrl: '', // Owner can paste real Mailchimp/ConvertKit/Formspree endpoint
+      contactEmail: 'editorial@verdawell-example.com',
+      businessLocation: 'Editorial Operations — Remote Digital Publication'
+    };
+
+    /*************************************************************************
+     * 2. PERSISTENT STATE MANAGEMENT (localStorage)
+     *************************************************************************/
+    const STORAGE_KEYS = {
+      CONFIG: 'verdawell_cms_config_v1',
+      ARTICLES: 'verdawell_cms_articles_v1',
+      REVIEWS: 'verdawell_cms_reviews_v1'
+    };
+
+    let appState = {
+      config: loadState(STORAGE_KEYS.CONFIG, DEFAULT_CONFIG),
+      articles: loadState(STORAGE_KEYS.ARTICLES, DEFAULT_ARTICLES),
+      reviews: loadState(STORAGE_KEYS.REVIEWS, DEFAULT_REVIEWS),
+      selectedCategory: 'all',
+      articleSearchQuery: ''
+    };
+
+    function loadState(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : JSON.parse(JSON.stringify(fallback));
+      } catch (e) {
+        console.warn('Storage read fallback:', e);
+        return JSON.parse(JSON.stringify(fallback));
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.CONFIG, JSON.stringify(appState.config));
+        localStorage.setItem(STORAGE_KEYS.ARTICLES, JSON.stringify(appState.articles));
+        localStorage.setItem(STORAGE_KEYS.REVIEWS, JSON.stringify(appState.reviews));
+      } catch (e) {
+        showToast('Unable to save changes to browser storage.', 'error');
+      }
+    }
+
+    /*************************************************************************
+     * 3. UI HELPERS (Toast, Safe Escape, Brand Sync, Fallbacks)
+     *************************************************************************/
+    function escapeHtml(str) {
+      if (typeof str !== 'string') return '';
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const id = 'toast-' + Date.now();
+      const colors = type === 'error'
+        ? 'bg-red-900 text-white border-red-700'
+        : type === 'info'
+        ? 'bg-charcoal text-white border-slate-700'
+        : 'bg-forest text-white border-forest-light';
+
+      const el = document.createElement('div');
+      el.id = id;
+      el.className = `pointer-events-auto flex items-start gap-3 p-4 rounded-xl shadow-xl border ${colors} text-sm transition-all duration-300`;
+      el.innerHTML = `
+        <i data-lucide="${type === 'error' ? 'alert-circle' : type === 'info' ? 'info' : 'check-circle-2'}" class="w-5 h-5 shrink-0 mt-0.5 text-amberAccent"></i>
+        <p class="leading-snug flex-grow">${escapeHtml(message)}</p>
+      `;
+      container.appendChild(el);
+      lucide.createIcons();
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(8px)';
+        setTimeout(() => el.remove(), 300);
+      }, 4000);
+    }
+
+    function syncBrandIdentity() {
+      const name = appState.config.brandName || 'VerdaWell';
+      const tagline = appState.config.tagline || 'Science-Conscious Wellness';
+      document.querySelectorAll('.brand-name-display').forEach(el => el.textContent = name);
+      document.querySelectorAll('.brand-tagline-display').forEach(el => el.textContent = tagline);
+      document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    }
+
+    function populateStaticMenus() {
+      // Desktop Categories Dropdown
+      const deskDrop = document.getElementById('desktop-categories-dropdown');
+      if (deskDrop) {
+        deskDrop.innerHTML = CATEGORIES.map(cat => `
+          <button type="button" onclick="navigateToCategory('${cat.id}')" class="w-full text-left flex items-center gap-2.5 px-3 py-2.5 rounded-xl hover:bg-sage-muted text-sm text-charcoal hover:text-forest transition">
+            <i data-lucide="${cat.icon}" class="w-4 h-4 text-forest shrink-0"></i>
+            <span class="font-medium">${escapeHtml(cat.name)}</span>
+          </button>
+        `).join('');
+      }
+
+      // Mobile Categories
+      const mobCats = document.getElementById('mobile-categories-list');
+      if (mobCats) {
+        mobCats.innerHTML = CATEGORIES.map(cat => `
+          <button type="button" onclick="navigateToCategory('${cat.id}'); closeMobileMenu();" class="text-left flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-sage-muted text-sm text-slate-700">
+            <i data-lucide="${cat.icon}" class="w-4 h-4 text-forest shrink-0"></i>
+            <span>${escapeHtml(cat.shortName)}</span>
+          </button>
+        `).join('');
+      }
+
+      // Footer Categories
+      const footCats = document.getElementById('footer-categories-list');
+      if (footCats) {
+        footCats.innerHTML = CATEGORIES.map(cat => `
+          <li>
+            <button type="button" onclick="navigateToCategory('${cat.id}')" class="hover:text-white transition text-left">
+              ${escapeHtml(cat.name)}
+            </button>
+          </li>
+        `).join('');
+      }
+    }
+
+    function getCategoryById(id) {
+      return CATEGORIES.find(c => c.id === id) || CATEGORIES[0];
+    }
+
+    function handleImageError(img) {
+      img.onerror = null;
+      img.src = 'https://placehold.co/900x600/D8E2DC/1B4332?text=Wellness+Editorial+Image';
+    }
+
+    /*************************************************************************
+     * 4. SEO META & JSON-LD SCHEMA UPDATER
+     *************************************************************************/
+    function updateSeoHead({ title, description, path = '', schema = null }) {
+      const brand = appState.config.brandName;
+      const domain = (appState.config.siteDomain || 'https://verdawell-example.com').replace(/\/$/, '');
+      document.title = `${title} | ${brand}`;
+      document.getElementById('meta-title').textContent = `${title} | ${brand}`;
+      document.getElementById('meta-desc').setAttribute('content', description);
+      document.getElementById('canonical-link').setAttribute('href', `${domain}/${path}`);
+
+      const schemaScript = document.getElementById('json-ld-schema');
+      const payload = schema || {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        'name': title,
+        'description': description,
+        'publisher': {
+          '@type': 'Organization',
+          'name': brand
+        }
+      };
+      schemaScript.textContent = JSON.stringify(payload);
+    }
+
+    function updateBreadcrumbs(items) {
+      const bar = document.getElementById('breadcrumb-bar');
+      const container = document.getElementById('breadcrumb-content');
+      if (!items || items.length === 0) {
+        bar.classList.add('hidden');
+        return;
+      }
+      bar.classList.remove('hidden');
+      container.innerHTML = items.map((item, idx) => {
+        const isLast = idx === items.length - 1;
+        if (isLast) {
+          return `<span class="font-semibold text-forest truncate max-w-xs sm:max-w-md" aria-current="page">${escapeHtml(item.label)}</span>`;
+        }
+        return `
+          <a href="${item.href}" class="hover:text-forest transition">${escapeHtml(item.label)}</a>
+          <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>
+        `;
+      }).join('');
+    }
+
+    /*************************************************************************
+     * 5. VIEW RENDERERS (HOMEPAGE, ARTICLES, REVIEWS, ALL 8 PAGES)
+     *************************************************************************/
+    function renderHomeView() {
+      const brand = escapeHtml(appState.config.brandName);
+      updateSeoHead({
+        title: 'Your Journey to Better Health Starts Here',
+        description: 'Discover practical wellness insights, healthy lifestyle tips, nutrition guidance, and carefully researched product reviews to help you make informed decisions.',
+        path: ''
+      });
+      updateBreadcrumbs([]);
+
+      const latestArticles = appState.articles.slice(0, 6);
+      const featuredReviews = appState.reviews.slice(0, 3);
+
+      const wellnessTips = [
+        {
+          icon: 'apple',
+          title: 'Balanced Whole-Food Eating',
+          tip: 'Aim to include a source of fiber-rich plants and quality protein at every meal to stabilize afternoon energy and promote natural fullness.'
+        },
+        {
+          icon: 'footprints',
+          title: 'Consistent Daily Movement',
+          tip: 'Break up prolonged desk work with 5-minute brisk walks every 60–90 minutes alongside 150+ minutes of weekly moderate aerobic activity.'
+        },
+        {
+          icon: 'moon',
+          title: 'Restorative Sleep Habits',
+          tip: 'Keep a consistent wake time 7 days a week and get 10–15 minutes of outdoor morning light to anchor your natural circadian clock.'
+        },
+        {
+          icon: 'droplets',
+          title: 'Intentional Hydration',
+          tip: 'Begin the morning with a full glass of water and keep a reusable bottle visible throughout the day rather than waiting until thirst peaks.'
+        },
+        {
+          icon: 'sparkles',
+          title: 'Sustainable Evening Routines',
+          tip: 'Create a 30-minute screen-free wind-down ritual—such as light stretching, reading, or herbal tea—to signal nervous system recovery.'
+        }
+      ];
+
+      return `
+        <!-- HERO SECTION -->
+        <section class="relative overflow-hidden bg-beige pt-8 pb-16 sm:py-20 border-b border-sage-light">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <div class="lg:col-span-6 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage-light/70 text-forest text-xs font-semibold tracking-wide">
+                  <i data-lucide="shield-check" class="w-4 h-4 text-forest"></i>
+                  <span>Evidence-Conscious Health &amp; Lifestyle Resource</span>
+                </div>
+                <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-forest leading-[1.14] tracking-tight">
+                  Your Journey to Better Health Starts Here
+                </h1>
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                  Discover practical wellness insights, healthy lifestyle tips, nutrition guidance, and carefully researched product reviews to help you make informed decisions.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+                  <a href="#articles" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-forest hover:bg-forest-light text-white font-semibold text-sm tracking-wide shadow-md hover:shadow-lg transition">
+                    <span>EXPLORE WELLNESS ARTICLES</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </a>
+                  <a href="#categories-section" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-white hover:bg-sage-muted text-forest font-semibold text-sm tracking-wide border border-forest/20 transition">
+                    <span>DISCOVER HEALTH &amp; WELLNESS</span>
+                  </a>
+                </div>
+                <!-- Trust Pillars -->
+                <div class="pt-4 grid grid-cols-3 gap-4 border-t border-sage-light/80 max-w-lg text-xs text-slate-600">
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="book-open-check" class="w-4 h-4 text-forest shrink-0"></i>
+                    <span>Source-Cited Guides</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="scale" class="w-4 h-4 text-forest shrink-0"></i>
+                    <span>Unbiased Reviews</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="heart-handshake" class="w-4 h-4 text-forest shrink-0"></i>
+                    <span>Clear Disclosures</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-6">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] img-fallback">
+                  <img
+                    src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=85"
+                    alt="Person practicing mindful morning movement outdoors in serene natural light"
+                    onerror="handleImageError(this)"
+                    class="w-full h-full object-cover"
+                  />
+                  <div class="absolute bottom-4 left-4 right-4 sm:right-auto bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-sage-light max-w-xs">
+                    <div class="flex items-center gap-3">
+                      <div class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shrink-0">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-amberAccent"></i>
+                      </div>
+                      <div>
+                        <p class="text-xs font-bold text-forest">Editorial Integrity First</p>
+                        <p class="text-[11px] text-slate-600 leading-snug">Zero miracle claims. Transparent methodology &amp; verified references.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FEATURED CATEGORIES (7 CARDS) -->
+        <section id="categories-section" class="py-16 sm:py-20 bg-white border-b border-sage-light">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">Core Pillars</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-forest mt-1">Explore Health &amp; Wellness Categories</h2>
+              </div>
+              <p class="text-sm text-slate-600 max-w-md">
+                Browse practical guides organized around sustainable daily habits, balanced nutrition, and preventive self-care.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              ${CATEGORIES.map(cat => `
+                <button
+                  type="button"
+                  onclick="navigateToCategory('${cat.id}')"
+                  class="group text-left bg-beige hover:bg-forest rounded-2xl p-6 border border-sage-light hover:border-forest transition-all duration-300 shadow-xs hover:shadow-xl flex flex-col justify-between"
+                >
+                  <div>
+                    <div class="w-12 h-12 rounded-xl bg-white group-hover:bg-white/15 text-forest group-hover:text-amberAccent flex items-center justify-center mb-5 shadow-xs transition">
+                      <i data-lucide="${cat.icon}" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-editorial text-lg font-bold text-forest group-hover:text-white transition mb-2">
+                      ${escapeHtml(cat.name)}
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sage-light leading-relaxed transition">
+                      ${escapeHtml(cat.description)}
+                    </p>
+                  </div>
+                  <div class="mt-5 pt-3 border-t border-sage-light/70 group-hover:border-white/15 flex items-center justify-between text-xs font-semibold text-forest group-hover:text-amberAccent">
+                    <span>Browse Guides</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- LATEST ARTICLES SECTION -->
+        <section class="py-16 sm:py-20 bg-beige">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">Evidence-Conscious Journal</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-forest mt-1">Latest Wellness Articles</h2>
+              </div>
+              <a href="#articles" class="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-forest-light transition">
+                <span>View All Articles (${appState.articles.length})</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+              ${latestArticles.map(article => renderArticleCard(article)).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- FEATURED PRODUCT REVIEWS SECTION -->
+        <section class="py-16 sm:py-20 bg-white border-y border-sage-light">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">Independent Buyer Guides</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-forest mt-1">Featured Product Reviews</h2>
+              </div>
+              <a href="#reviews" class="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-forest-light transition">
+                <span>Compare All Reviewed Products</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+
+            <!-- Inline Affiliate Transparency Note -->
+            <p class="text-xs text-slate-500 bg-beige px-4 py-2.5 rounded-xl border border-sage-light mb-8 inline-block">
+              <strong class="text-forest">Disclosure:</strong> Reviews evaluate formulation transparency, materials, and published evidence. Purchases via partner links may earn ${brand} a commission at no added cost to you.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+              ${featuredReviews.map(rev => renderReviewCard(rev)).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- DAILY WELLNESS TIPS SECTION -->
+        <section class="py-16 sm:py-20 bg-sage-muted/60">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">Actionable Habits</span>
+              <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-forest mt-1">Five Daily Foundations for Lifelong Wellness</h2>
+              <p class="text-sm sm:text-base text-slate-600 mt-3">
+                Small, repeatable daily routines outperform extreme short-term challenges. Start with one habit this week.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+              ${wellnessTips.map((item, idx) => `
+                <div class="bg-white rounded-2xl p-6 border border-sage-light shadow-xs flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between mb-4">
+                      <div class="w-10 h-10 rounded-xl bg-sage-light/70 text-forest flex items-center justify-center">
+                        <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+                      </div>
+                      <span class="text-xs font-bold text-slate-400">0${idx + 1}</span>
+                    </div>
+                    <h3 class="font-editorial text-base font-bold text-forest mb-2">${escapeHtml(item.title)}</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${escapeHtml(item.tip)}</p>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- NEWSLETTER SUBSCRIPTION SECTION -->
+        <section class="py-16 sm:py-20 bg-beige">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-forest rounded-3xl p-8 sm:p-12 text-white shadow-xl relative overflow-hidden">
+              <div class="relative z-10 max-w-2xl mx-auto text-center space-y-4">
+                <div class="w-12 h-12 rounded-2xl bg-white/10 text-amberAccent flex items-center justify-center mx-auto">
+                  <i data-lucide="mail-open" class="w-6 h-6"></i>
+                </div>
+                <h2 class="font-editorial text-3xl sm:text-4xl font-bold">Get Wellness Tips Delivered to Your Inbox</h2>
+                <p class="text-sm sm:text-base text-sage-light leading-relaxed">
+                  Receive a weekly digest of practical nutrition guides, movement routines, and objective product evaluations. No spam, no sensationalized health claims.
+                </p>
+
+                <form onsubmit="handleNewsletterSubmit(event)" class="pt-3 flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+                  <label for="newsletter-email" class="sr-only">Email address</label>
+                  <input
+                    id="newsletter-email"
+                    type="email"
+                    required
+                    placeholder="Enter your email address..."
+                    class="flex-grow px-4 py-3.5 rounded-xl bg-white text-charcoal placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amberAccent"
+                  />
+                  <button
+                    type="submit"
+                    class="px-6 py-3.5 rounded-xl bg-amberAccent hover:bg-amberAccent-dark text-forest font-bold text-sm transition shrink-0 shadow-md"
+                  >
+                    Subscribe
+                  </button>
+                </form>
+
+                <!-- Honest Email Service Endpoint Status -->
+                <div id="newsletter-status-box" class="pt-2 text-xs text-sage-light/90">
+                  ${appState.config.newsletterActionUrl
+                    ? `<p>Connected to configured email provider. By subscribing, you agree to our <a href="#privacy-policy" class="underline text-white">Privacy Policy</a>.</p>`
+                    : `<p class="bg-forest-dark/80 border border-forest-light/60 rounded-xl px-4 py-2.5 inline-block text-left sm:text-center">
+                        <strong class="text-amberAccent">Site Owner Notice:</strong> Live email delivery is awaiting your email service endpoint (Mailchimp, ConvertKit, Brevo, etc.). <button type="button" onclick="openCmsModal('brand')" class="underline text-white font-semibold ml-1">Connect Endpoint in Site Studio</button>
+                      </p>`
+                  }
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderArticleCard(article) {
+      const cat = getCategoryById(article.categoryId);
+      return `
+        <article class="bg-white rounded-2xl overflow-hidden border border-sage-light shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <a href="#article/${encodeURIComponent(article.slug)}" class="block relative aspect-[16/10] overflow-hidden img-fallback">
+              <img
+                src="${escapeHtml(article.featuredImage)}"
+                alt="${escapeHtml(article.imageAlt || article.title)}"
+                onerror="handleImageError(this)"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-forest text-xs font-semibold shadow-xs">
+                ${escapeHtml(cat.shortName)}
+              </span>
+            </a>
+            <div class="p-6">
+              <div class="flex items-center gap-3 text-xs text-slate-500 mb-2.5">
+                <span class="inline-flex items-center gap-1">
+                  <i data-lucide="calendar" class="w-3.5 h-3.5 text-forest"></i>
+                  ${escapeHtml(article.publishedDate)}
+                </span>
+                <span>&bull;</span>
+                <span>${escapeHtml(article.readTime)}</span>
+              </div>
+              <h3 class="font-editorial text-xl font-bold text-forest group-hover:text-forest-light transition leading-snug mb-2.5">
+                <a href="#article/${encodeURIComponent(article.slug)}">${escapeHtml(article.title)}</a>
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed line-clamp-3">
+                ${escapeHtml(article.excerpt)}
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-beige">
+            <span class="text-xs text-slate-500 truncate max-w-[60%]">By ${escapeHtml(article.author.name)}</span>
+            <a href="#article/${encodeURIComponent(article.slug)}" class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-amberAccent-dark transition">
+              <span>Read More</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderReviewCard(review) {
+      return `
+        <article class="bg-beige rounded-2xl overflow-hidden border border-sage-light shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <a href="#review/${encodeURIComponent(review.slug)}" class="block relative aspect-[16/10] overflow-hidden img-fallback">
+              <img
+                src="${escapeHtml(review.image)}"
+                alt="${escapeHtml(review.imageAlt || review.productName)}"
+                onerror="handleImageError(this)"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-forest text-white text-xs font-semibold">
+                Product Evaluation
+              </span>
+            </a>
+            <div class="p-6">
+              <h3 class="font-editorial text-lg font-bold text-forest leading-snug mb-2">
+                <a href="#review/${encodeURIComponent(review.slug)}" class="hover:underline">${escapeHtml(review.productName)}</a>
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                ${escapeHtml(review.shortOverview)}
+              </p>
+              <div class="space-y-1.5 bg-white p-3.5 rounded-xl border border-sage-light/80">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Key Evaluation Notes</p>
+                <ul class="space-y-1 text-xs text-slate-700">
+                  ${review.verifiedSpecs.slice(0, 3).map(spec => `
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-3.5 h-3.5 text-forest shrink-0 mt-0.5"></i>
+                      <span>${escapeHtml(spec)}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="#review/${encodeURIComponent(review.slug)}" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-forest hover:bg-forest-light text-white font-semibold text-sm transition">
+              <span>Read Full Review</span>
+              <i data-lucide="file-text" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </article>
+      `;
+    }
+
+    /*************************************************************************
+     * 6. ARTICLES HUB & FULL ARTICLE READER VIEW
+     *************************************************************************/
+    function renderArticlesHubView() {
+      updateSeoHead({
+        title: 'Wellness Articles & Evidence-Conscious Guides',
+        description: 'Explore practical guides on nutrition, fitness, weight balance, supplements, healthy aging, and mental wellness.',
+        path: 'articles'
+      });
+      updateBreadcrumbs([
+        { label: 'Home', href: '#home' },
+        { label: 'Wellness Articles', href: '#articles' }
+      ]);
+
+      const filtered = appState.articles.filter(art => {
+        const matchesCat = appState.selectedCategory === 'all' || art.categoryId === appState.selectedCategory;
+        const q = appState.articleSearchQuery.trim().toLowerCase();
+        const matchesQuery = !q ||
+          art.title.toLowerCase().includes(q) ||
+          art.excerpt.toLowerCase().includes(q) ||
+          art.templateType.toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
+      });
+
+      return `
+        <section class="py-12 sm:py-16">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-10">
+              <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">Knowledge Library</span>
+              <h1 class="font-editorial text-3xl sm:text-5xl font-bold text-forest mt-2">Wellness Articles &amp; Practical Guides</h1>
+              <p class="text-base text-slate-600 mt-3 leading-relaxed">
+                Filter by health pillar or search specific topics. Every guide includes clear references, publication updates, and transparent editorial attribution.
+              </p>
+            </div>
+
+            <!-- Search & Category Filter Bar -->
+            <div class="bg-white p-4 sm:p-6 rounded-2xl border border-sage-light shadow-xs mb-10 space-y-4">
+              <div class="flex flex-col md:flex-row gap-4 justify-between">
+                <div class="relative flex-grow max-w-md">
+                  <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                  <input
+                    type="text"
+                    value="${escapeHtml(appState.articleSearchQuery)}"
+                    oninput="filterArticlesByQuery(this.value)"
+                    placeholder="Filter articles by keyword..."
+                    class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-beige border border-sage-light text-sm focus:outline-none focus:border-forest"
+                  />
+                </div>
+                <button onclick="openCmsModal('articles')" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-forest text-white text-xs sm:text-sm font-semibold hover:bg-forest-light transition">
+                  <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                  <span>Publish New Article</span>
+                </button>
+              </div>
+
+              <!-- Category Pills -->
+              <div class="flex flex-wrap gap-2 pt-1">
+                <button
+                  type="button"
+                  onclick="selectArticleCategory('all')"
+                  class="px-3.5 py-2 rounded-xl text-xs font-semibold transition ${appState.selectedCategory === 'all' ? 'bg-forest text-white' : 'bg-beige text-charcoal hover:bg-sage-light'}"
+                >
+                  All Topics (${appState.articles.length})
+                </button>
+                ${CATEGORIES.map(cat => `
+                  <button
+                    type="button"
+                    onclick="selectArticleCategory('${cat.id}')"
+                    class="px-3.5 py-2 rounded-xl text-xs font-semibold transition ${appState.selectedCategory === cat.id ? 'bg-forest text-white' : 'bg-beige text-charcoal hover:bg-sage-light'}"
+                  >
+                    ${escapeHtml(cat.name)}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Articles Grid -->
+            ${filtered.length > 0 ? `
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                ${filtered.map(a => renderArticleCard(a)).join('')}
+              </div>
+            ` : `
+              <div class="bg-white rounded-2xl p-12 text-center border border-sage-light">
+                <i data-lucide="search-x" class="w-10 h-10 text-slate-400 mx-auto mb-3"></i>
+                <h2 class="font-editorial text-xl font-bold text-forest">No matching articles found</h2>
+                <p class="text-sm text-slate-600 mt-1 mb-4">Try clearing your search term or selecting "All Topics".</p>
+                <button type="button" onclick="resetArticleFilters()" class="px-5 py-2.5 rounded-xl bg-forest text-white text-sm font-semibold">Reset Filters</button>
+              </div>
+            `}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderSingleArticleView(slug) {
+      const article = appState.articles.find(a => a.slug === slug) || appState.articles[0];
+      const cat = getCategoryById(article.categoryId);
+
+      // Parse H2/H3 headings from contentHtml to build automatic Table of Contents
+      const tempDiv = document.createElement('div');
+      tempDiv.innerHTML = article.contentHtml;
+      const headings = Array.from(tempDiv.querySelectorAll('h2, h3')).map((h, i) => {
+        if (!h.id) h.id = 'section-' + i;
+        return {
+          id: h.id,
+          text: h.textContent,
+          level: h.tagName.toLowerCase()
+        };
+      });
+      const processedHtml = tempDiv.innerHTML;
+
+      const relatedArticles = appState.articles
+        .filter(a => a.id !== article.id)
+        .slice(0, 3);
+
+      updateSeoHead({
+        title: article.title,
+        description: article.excerpt,
+        path: `article/${article.slug}`,
+        schema: {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          'headline': article.title,
+          'description': article.excerpt,
+          'datePublished': article.publishedDate,
+          'dateModified': article.updatedDate,
+          'author': {
+            '@type': 'Person',
+            'name': article.author.name
+          },
+          'publisher': {
+            '@type': 'Organization',
+            'name': appState.config.brandName
+          }
+        }
+      });
+
+      updateBreadcrumbs([
+        { label: 'Home', href: '#home' },
+        { label: 'Articles', href: '#articles' },
+        { label: cat.shortName, href: '#articles' },
+        { label: article.title, href: `#article/${article.slug}` }
+      ]);
+
+      return `
+        <article class="py-10 sm:py-14">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Article Header -->
+            <header class="max-w-4xl mx-auto text-center space-y-4 mb-10">
+              <div class="flex items-center justify-center flex-wrap gap-2">
+                <span class="px-3.5 py-1 rounded-full bg-sage-light text-forest text-xs font-bold">${escapeHtml(cat.name)}</span>
+                <span class="px-3 py-1 rounded-full bg-white border border-sage-light text-slate-600 text-xs font-medium">${escapeHtml(article.templateType)}</span>
+              </div>
+              <h1 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-forest leading-tight">
+                ${escapeHtml(article.title)}
+              </h1>
+              <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto">
+                ${escapeHtml(article.excerpt)}
+              </p>
+
+              <!-- Metadata Bar -->
+              <div class="pt-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-slate-600">
+                <span>By <strong class="text-forest">${escapeHtml(article.author.name)}</strong></span>
+                <span>&bull;</span>
+                <span>Published: ${escapeHtml(article.publishedDate)}</span>
+                <span>&bull;</span>
+                <span>Updated: <strong>${escapeHtml(article.updatedDate)}</strong></span>
+                <span>&bull;</span>
+                <span>${escapeHtml(article.readTime)}</span>
+              </div>
+            </header>
+
+            <!-- Featured Image -->
+            <div class="max-w-5xl mx-auto mb-12">
+              <div class="rounded-3xl overflow-hidden shadow-lg border border-sage-light aspect-[16/8] img-fallback">
+                <img
+                  src="${escapeHtml(article.featuredImage)}"
+                  alt="${escapeHtml(article.imageAlt || article.title)}"
+                  onerror="handleImageError(this)"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <p class="text-xs text-slate-500 mt-2 text-right italic">${escapeHtml(article.imageAlt || '')}</p>
+            </div>
+
+            <!-- Two-Column Reading Layout (TOC Sidebar + Main Content) -->
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+              <!-- Sticky Sidebar: Table of Contents & Share -->
+              <aside class="lg:col-span-4 space-y-6">
+                <div class="lg:sticky lg:top-28 space-y-6">
+                  ${headings.length > 0 ? `
+                    <div class="bg-white rounded-2xl p-6 border border-sage-light shadow-xs">
+                      <h2 class="font-editorial text-base font-bold text-forest mb-3 flex items-center gap-2">
+                        <i data-lucide="list" class="w-4 h-4 text-amberAccent-dark"></i>
+                        <span>In This Article</span>
+                      </h2>
+                      <nav aria-label="Table of Contents" class="space-y-2 text-sm">
+                        ${headings.map(h => `
+                          <button
+                            type="button"
+                            onclick="scrollToArticleSection('${h.id}')"
+                            class="block text-left w-full text-slate-600 hover:text-forest transition leading-snug ${h.level === 'h3' ? 'pl-4 text-xs' : 'font-medium'}"
+                          >
+                            ${escapeHtml(h.text)}
+                          </button>
+                        `).join('')}
+                      </nav>
+                    </div>
+                  ` : ''}
+
+                  <!-- Social Share Box -->
+                  <div class="bg-white rounded-2xl p-5 border border-sage-light shadow-xs">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Share This Guide</p>
+                    <div class="flex items-center gap-2">
+                      <button type="button" onclick="copyCurrentShareLink()" class="flex-grow inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-beige hover:bg-sage-light text-forest text-xs font-semibold transition">
+                        <i data-lucide="link" class="w-4 h-4"></i>
+                        <span>Copy Article Link</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Medical Disclaimer Reminder -->
+                  <div class="bg-sage-muted rounded-2xl p-5 border border-sage-light text-xs text-slate-600 leading-relaxed">
+                    <strong class="text-forest block mb-1">Educational Content Only</strong>
+                    This article is reviewed for editorial accuracy and source transparency. It does not substitute for personalized clinical care. <a href="#medical-disclaimer" class="underline text-forest font-medium">Read Disclaimer</a>.
+                  </div>
+                </div>
+              </aside>
+
+              <!-- Main Article Body -->
+              <div class="lg:col-span-8 space-y-10">
+                <div class="bg-white rounded-3xl p-6 sm:p-10 border border-sage-light shadow-xs editorial-prose">
+                  ${processedHtml}
+
+                  <!-- Internal Navigation Prompt -->
+                  <div class="mt-8 p-5 rounded-2xl bg-beige border border-sage-light flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div>
+                      <p class="text-xs font-bold uppercase tracking-wider text-amberAccent-dark">Continue Exploring</p>
+                      <p class="text-sm font-semibold text-forest mt-0.5">Looking for transparent, research-backed wellness product evaluations?</p>
+                    </div>
+                    <a href="#reviews" class="px-4 py-2.5 rounded-xl bg-forest text-white text-xs font-semibold hover:bg-forest-light transition shrink-0">
+                      Explore Product Reviews
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Frequently Asked Questions Section -->
+                ${article.faqs && article.faqs.length > 0 ? `
+                  <section class="bg-white rounded-3xl p-6 sm:p-8 border border-sage-light shadow-xs">
+                    <h2 class="font-editorial text-2xl font-bold text-forest mb-5">Frequently Asked Questions</h2>
+                    <div class="space-y-4">
+                      ${article.faqs.map(faq => `
+                        <div class="p-5 rounded-2xl bg-beige border border-sage-light/80">
+                          <h3 class="font-editorial text-base font-bold text-forest mb-2">${escapeHtml(faq.q)}</h3>
+                          <p class="text-sm text-slate-600 leading-relaxed">${escapeHtml(faq.a)}</p>
+                        </div>
+                      `).join('')}
+                    </div>
+                  </section>
+                ` : ''}
+
+                <!-- External Credible References -->
+                ${article.references && article.references.length > 0 ? `
+                  <section class="bg-white rounded-3xl p-6 sm:p-8 border border-sage-light shadow-xs">
+                    <h2 class="font-editorial text-xl font-bold text-forest mb-3 flex items-center gap-2">
+                      <i data-lucide="book-marked" class="w-5 h-5 text-forest"></i>
+                      <span>References &amp; Public Health Sources</span>
+                    </h2>
+                    <ol class="list-decimal pl-5 space-y-2 text-sm text-slate-600">
+                      ${article.references.map(ref => `
+                        <li>
+                          <a href="${escapeHtml(ref.url)}" target="_blank" rel="noopener noreferrer" class="text-forest underline hover:text-amberAccent-dark transition">
+                            ${escapeHtml(ref.label)}
+                          </a>
+                        </li>
+                      `).join('')}
+                    </ol>
+                  </section>
+                ` : ''}
+
+                <!-- Author Biography Card (Non-Clinical Transparency) -->
+                <section class="bg-forest text-white rounded-3xl p-6 sm:p-8 shadow-md flex flex-col sm:flex-row items-start gap-5">
+                  <div class="w-14 h-14 rounded-2xl bg-white/15 text-amberAccent flex items-center justify-center font-editorial text-xl font-bold shrink-0">
+                    ${escapeHtml(article.author.name.charAt(0))}
+                  </div>
+                  <div class="space-y-1.5">
+                    <span class="text-[11px] uppercase tracking-widest text-amberAccent font-bold">About the Author</span>
+                    <h3 class="font-editorial text-xl font-bold">${escapeHtml(article.author.name)}</h3>
+                    <p class="text-xs text-sage-light font-medium">${escapeHtml(article.author.role)}</p>
+                    <p class="text-sm text-sage-light/90 leading-relaxed pt-1">${escapeHtml(article.author.bio)}</p>
+                  </div>
+                </section>
+              </div>
+            </div>
+
+            <!-- Related Articles -->
+            <section class="mt-16 pt-12 border-t border-sage-light">
+              <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-forest mb-7">Related Wellness Guides</h2>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                ${relatedArticles.map(rel => renderArticleCard(rel)).join('')}
+              </div>
+            </section>
+          </div>
+        </article>
+      `;
+    }
+
+    /*************************************************************************
+     * 7. PRODUCT REVIEWS HUB & INDIVIDUAL REVIEW PAGE
+     *************************************************************************/
+    function renderReviewsHubView() {
+      const brand = escapeHtml(appState.config.brandName);
+      updateSeoHead({
+        title: 'Honest Wellness Product Reviews & Comparisons',
+        description: 'Transparent, evidence-conscious reviews and comparison tables for wellness supplements, nutrition blends, and sleep ergonomics.',
+        path: 'reviews'
+      });
+      updateBreadcrumbs([
+        { label: 'Home', href: '#home' },
+        { label: 'Product Reviews', href: '#reviews' }
+      ]);
+
+      return `
+        <section class="py-12 sm:py-16">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+              <div class="max-w-3xl">
+                <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">Buyer Research &amp; Comparisons</span>
+                <h1 class="font-editorial text-3xl sm:text-5xl font-bold text-forest mt-2">Wellness Product Reviews</h1>
+                <p class="text-base text-slate-600 mt-3 leading-relaxed">
+                  We evaluate wellness products based on ingredient transparency, third-party quality verification, realistic scientific context, and value—never hype or fabricated claims.
+                </p>
+              </div>
+              <button onclick="openCmsModal('affiliates')" type="button" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-forest text-white text-xs sm:text-sm font-semibold hover:bg-forest-light transition shrink-0">
+                <i data-lucide="edit-3" class="w-4 h-4"></i>
+                <span>Manage Products &amp; Affiliate Links</span>
+              </button>
+            </div>
+
+            <!-- Prominent FTC Affiliate Disclosure Banner -->
+            <div class="bg-white border-l-4 border-amberAccent rounded-2xl p-5 shadow-xs mb-10 text-sm text-slate-600">
+              <strong class="text-forest">Affiliate Transparency Notice:</strong> ${brand} participates in vetted affiliate partnerships. When you click a partner button and make a purchase, we may receive a referral commission at zero extra cost to you. Every review separates verified label facts from customizable product placeholders.
+            </div>
+
+            <!-- Product Comparison Table -->
+            <div class="bg-white rounded-3xl border border-sage-light shadow-xs overflow-hidden mb-14">
+              <div class="px-6 py-5 border-b border-sage-light flex items-center justify-between">
+                <h2 class="font-editorial text-xl font-bold text-forest">Quick Product Comparison</h2>
+                <span class="text-xs text-slate-500">Scroll horizontally on mobile</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse min-w-[680px]">
+                  <thead>
+                    <tr class="bg-beige text-xs uppercase tracking-wider text-forest border-b border-sage-light">
+                      <th class="py-4 px-6 font-bold">Product</th>
+                      <th class="py-4 px-6 font-bold">Primary Focus</th>
+                      <th class="py-4 px-6 font-bold">Verified Price</th>
+                      <th class="py-4 px-6 font-bold text-right">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-sage-light/70 text-sm">
+                    ${appState.reviews.map(rev => {
+                      const hasUrl = rev.affiliateUrl && rev.affiliateUrl.trim().length > 0;
+                      return `
+                        <tr class="hover:bg-beige/40 transition">
+                          <td class="py-4 px-6">
+                            <a href="#review/${encodeURIComponent(rev.slug)}" class="font-editorial font-bold text-forest hover:underline block">
+                              ${escapeHtml(rev.productName)}
+                            </a>
+                            <span class="text-xs text-slate-500">Updated ${escapeHtml(rev.lastUpdated)}</span>
+                          </td>
+                          <td class="py-4 px-6 text-slate-600 max-w-xs">${escapeHtml(rev.shortOverview)}</td>
+                          <td class="py-4 px-6 font-medium text-charcoal">${escapeHtml(rev.priceDisplay)}</td>
+                          <td class="py-4 px-6 text-right space-x-2 whitespace-nowrap">
+                            <a href="#review/${encodeURIComponent(rev.slug)}" class="inline-block px-3.5 py-2 rounded-xl border border-sage-light text-forest font-semibold text-xs hover:bg-sage-muted transition">
+                              Full Review
+                            </a>
+                            ${hasUrl ? `
+                              <a href="${escapeHtml(rev.affiliateUrl)}" target="_blank" rel="sponsored noopener noreferrer" class="inline-flex items-center gap-1 px-4 py-2 rounded-xl bg-forest text-white font-semibold text-xs hover:bg-forest-light transition">
+                                <span>${escapeHtml(rev.ctaLabel)}</span>
+                                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                              </a>
+                            ` : `
+                              <button type="button" onclick="openCmsModal('affiliates')" class="inline-flex items-center gap-1 px-4 py-2 rounded-xl bg-amberAccent/30 text-forest font-semibold text-xs hover:bg-amberAccent/50 transition">
+                                <span>Set Affiliate URL</span>
+                              </button>
+                            `}
+                          </td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Detailed Review Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+              ${appState.reviews.map(rev => renderReviewCard(rev)).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderSingleReviewView(slug) {
+      const review = appState.reviews.find(r => r.slug === slug) || appState.reviews[0];
+      const hasAffiliateUrl = review.affiliateUrl && review.affiliateUrl.trim().length > 0;
+
+      updateSeoHead({
+        title: `${review.productName} — Honest Evaluation`,
+        description: review.shortOverview,
+        path: `review/${review.slug}`,
+        schema: {
+          '@context': 'https://schema.org',
+          '@type': 'Review',
+          'name': review.productName,
+          'reviewBody': review.shortOverview,
+          'dateModified': review.lastUpdated,
+          'author': {
+            '@type': 'Organization',
+            'name': appState.config.brandName
+          }
+        }
+      });
+
+      updateBreadcrumbs([
+        { label: 'Home', href: '#home' },
+        { label: 'Product Reviews', href: '#reviews' },
+        { label: review.productName, href: `#review/${review.slug}` }
+      ]);
+
+      return `
+        <article class="py-10 sm:py-14">
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <!-- Affiliate Disclosure Banner -->
+            <div class="bg-white border border-amberAccent/60 rounded-2xl p-4 text-xs text-slate-600 flex items-start gap-3">
+              <i data-lucide="info" class="w-4 h-4 text-amberAccent-dark shrink-0 mt-0.5"></i>
+              <p>
+                <strong class="text-forest">Affiliate Disclosure:</strong> This review contains affiliate links. If you purchase through our partner button, ${escapeHtml(appState.config.brandName)} may earn a commission at no additional cost to you. <a href="#affiliate-disclosure" class="underline text-forest">Learn how we fund our research</a>.
+              </p>
+            </div>
+
+            <!-- Product Hero Overview Card -->
+            <div class="bg-white rounded-3xl p-6 sm:p-10 border border-sage-light shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-5">
+                <div class="rounded-2xl overflow-hidden border border-sage-light aspect-square img-fallback">
+                  <img
+                    src="${escapeHtml(review.image)}"
+                    alt="${escapeHtml(review.imageAlt || review.productName)}"
+                    onerror="handleImageError(this)"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+
+              <div class="lg:col-span-7 space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage-light text-forest text-xs font-semibold">
+                  <span>Independent Product Evaluation &bull; Updated ${escapeHtml(review.lastUpdated)}</span>
+                </div>
+                <h1 class="font-editorial text-2xl sm:text-4xl font-bold text-forest leading-tight">
+                  ${escapeHtml(review.productName)}
+                </h1>
+                <p class="text-base text-slate-600 leading-relaxed">
+                  ${escapeHtml(review.shortOverview)}
+                </p>
+
+                <div class="p-4 rounded-2xl bg-beige border border-sage-light space-y-2 text-sm">
+                  <div class="flex justify-between gap-4">
+                    <span class="text-slate-500">Reference Price:</span>
+                    <span class="font-semibold text-charcoal text-right">${escapeHtml(review.priceDisplay)}</span>
+                  </div>
+                  <div class="flex justify-between gap-4">
+                    <span class="text-slate-500">Refund / Return Policy:</span>
+                    <span class="font-semibold text-charcoal text-right">${escapeHtml(review.refundPolicy)}</span>
+                  </div>
+                </div>
+
+                <!-- Primary Affiliate Call-to-Action Button -->
+                <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                  ${hasAffiliateUrl ? `
+                    <a
+                      href="${escapeHtml(review.affiliateUrl)}"
+                      target="_blank"
+                      rel="sponsored noopener noreferrer"
+                      class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-forest hover:bg-forest-light text-white font-bold text-sm shadow-md transition"
+                    >
+                      <span>${escapeHtml(review.ctaLabel)}</span>
+                      <i data-lucide="external-link" class="w-4 h-4"></i>
+                    </a>
+                  ` : `
+                    <button
+                      type="button"
+                      onclick="openCmsModal('affiliates')"
+                      class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-amberAccent hover:bg-amberAccent-dark text-forest font-bold text-sm shadow-sm transition"
+                    >
+                      <i data-lucide="link" class="w-4 h-4"></i>
+                      <span>Configure Affiliate Link in Site Studio</span>
+                    </button>
+                  `}
+                  <a href="#reviews" class="inline-flex items-center justify-center px-5 py-4 rounded-xl border border-sage-light text-forest font-semibold text-sm hover:bg-beige transition">
+                    Compare All Products
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Structured Review Sections -->
+            <div class="bg-white rounded-3xl p-6 sm:p-10 border border-sage-light shadow-xs editorial-prose">
+              <h2>1. Product Introduction &amp; What It Is</h2>
+              <p>${escapeHtml(review.whatItIs)}</p>
+
+              <h2>2. Who May Be Interested</h2>
+              <p>${escapeHtml(review.whoMayBeInterested)}</p>
+
+              <h2>3. Verified Ingredients &amp; Label Specifications</h2>
+              <p class="text-xs text-slate-500">Note: Only verified label details should be listed below. Edit these specifications anytime inside Site Studio as manufacturer labels update.</p>
+              <ul>
+                ${review.verifiedSpecs.map(s => `<li>${escapeHtml(s)}</li>`).join('')}
+              </ul>
+
+              <h2>4. How the Product Is Presented by Its Manufacturer</h2>
+              <p>${escapeHtml(review.manufacturerPresentation)}</p>
+
+              <h2>5. Available Scientific Evidence &amp; Limitations</h2>
+              <p>${escapeHtml(review.scientificEvidence)}</p>
+
+              <h2>6. Balanced Pros &amp; Cons</h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose my-6">
+                <div class="p-6 rounded-2xl bg-sage-muted/70 border border-sage-light">
+                  <h3 class="font-editorial text-lg font-bold text-forest mb-3 flex items-center gap-2">
+                    <i data-lucide="plus-circle" class="w-5 h-5 text-forest"></i>
+                    <span>Potential Strengths</span>
+                  </h3>
+                  <ul class="space-y-2.5 text-sm text-charcoal">
+                    ${review.pros.map(p => `
+                      <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-0.5"></i>
+                        <span>${escapeHtml(p)}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-beige border border-sage-light">
+                  <h3 class="font-editorial text-lg font-bold text-charcoal mb-3 flex items-center gap-2">
+                    <i data-lucide="minus-circle" class="w-5 h-5 text-amberAccent-dark"></i>
+                    <span>Limitations &amp; Considerations</span>
+                  </h3>
+                  <ul class="space-y-2.5 text-sm text-charcoal">
+                    ${review.cons.map(c => `
+                      <li class="flex items-start gap-2">
+                        <i data-lucide="alert-circle" class="w-4 h-4 text-amberAccent-dark shrink-0 mt-0.5"></i>
+                        <span>${escapeHtml(c)}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+              </div>
+
+              <h2>7. Price, Purchasing &amp; Refund Policy</h2>
+              <p>
+                <strong>Listed Price Reference:</strong> ${escapeHtml(review.priceDisplay)}<br/>
+                <strong>Refund &amp; Return Terms:</strong> ${escapeHtml(review.refundPolicy)}
+              </p>
+
+              <h2>8. Frequently Asked Questions</h2>
+              <div class="space-y-4 not-prose mt-4">
+                ${review.faqs.map(f => `
+                  <div class="p-5 rounded-2xl bg-beige border border-sage-light">
+                    <h3 class="font-editorial text-base font-bold text-forest mb-1.5">${escapeHtml(f.q)}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">${escapeHtml(f.a)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    /*************************************************************************
+     * 8. ALL 7 ESSENTIAL EDITORIAL & LEGAL PAGES
+     *************************************************************************/
+    function renderStaticEditorialPage(pageKey) {
+      const brand = escapeHtml(appState.config.brandName);
+      const email = escapeHtml(appState.config.contactEmail);
+
+      const pages = {
+        'about': {
+          title: 'About Us',
+          subtitle: 'Science-conscious health education, transparent research standards, and reader-first wellness guidance.',
+          breadcrumb: 'About Us',
+          body: `
+            <h2>Who We Are</h2>
+            <p>${brand} is an independent digital health and wellness publication created to help everyday readers navigate nutrition, physical activity, sleep, healthy aging, and wellness products with clarity and confidence.</p>
+            <p>In an online landscape crowded with exaggerated marketing promises and conflicting diet trends, our editorial team focuses on practical, well-researched, and balanced information grounded in established public health guidance.</p>
+
+            <h2>Our Mission</h2>
+            <p>Our mission is to bridge the gap between complex scientific literature and sustainable daily habits—empowering adults to ask better questions, build resilient routines, and make informed purchasing decisions.</p>
+
+            <h2>Why Readers Can Trust Our Content</h2>
+            <ul>
+              <li><strong>Non-Clinical Transparency:</strong> We never present ${brand} as a medical clinic or claim clinical credentials for our writers unless explicitly verified.</li>
+              <li><strong>Primary Source Citations:</strong> Whenever we discuss physiological mechanisms or dietary guidelines, we link directly to reputable public health organizations such as the NIH, WHO, and CDC.</li>
+              <li><strong>Strict Separation of Editorial &amp; Commerce:</strong> Affiliate partnerships never dictate our editorial conclusions or allow brands to buy positive ratings.</li>
+            </ul>
+
+            <h2>Our Approach to Product Research &amp; Reviews</h2>
+            <p>When evaluating supplements or wellness tools, we examine ingredient transparency, third-party testing certifications (such as USP or NSF), manufacturer return policies, and the actual scope—and limitations—of available scientific evidence.</p>
+          `
+        },
+        'privacy-policy': {
+          title: 'Privacy Policy',
+          subtitle: 'How we respect, protect, and handle visitor data on our publication.',
+          breadcrumb: 'Privacy Policy',
+          body: `
+            <p><em>Effective Date: January 1, 2026</em></p>
+            <h2>1. Information Collection</h2>
+            <p>${brand} respects your privacy. We collect personal information—such as your name and email address—only when you voluntarily submit it through our Contact form or subscribe to our email newsletter.</p>
+
+            <h2>2. Cookies &amp; Local Storage</h2>
+            <p>We use essential browser storage and functional cookies to remember site preferences and ensure fast page performance. Where third-party analytics or affiliate tracking links are active, standard referral cookies may be used to attribute qualifying purchases without exposing your personal identity to us.</p>
+
+            <h2>3. Website Analytics</h2>
+            <p>We may utilize privacy-conscious analytics tools (such as Google Analytics) to understand aggregate traffic patterns, popular articles, and device compatibility so we can improve reader experience.</p>
+
+            <h2>4. Third-Party Services &amp; Affiliate Partners</h2>
+            <p>Our articles contain links to external reference websites and vetted affiliate merchants. Once you leave ${brand}, the privacy policy of the destination website governs your data.</p>
+
+            <h2>5. Email Subscriptions</h2>
+            <p>Every newsletter email includes a clear one-click unsubscribe link. We never sell, rent, or trade subscriber email lists to third-party brokers.</p>
+
+            <h2>6. User Privacy Rights &amp; Data Protection</h2>
+            <p>Depending on your jurisdiction (including GDPR and CCPA frameworks), you have the right to request access to, correction of, or deletion of personal data you have shared with us. To exercise these rights, contact us at <strong>${email}</strong>.</p>
+          `
+        },
+        'terms': {
+          title: 'Terms and Conditions',
+          subtitle: 'Guidelines governing the use of our website, intellectual property, and external resources.',
+          breadcrumb: 'Terms & Conditions',
+          body: `
+            <h2>1. Acceptance of Terms</h2>
+            <p>By accessing and reading ${brand}, you agree to comply with these Terms and Conditions and all applicable laws. If you do not agree with any part of these terms, please discontinue use of the website.</p>
+
+            <h2>2. Educational Use &amp; Intellectual Property</h2>
+            <p>All original articles, editorial graphics, comparison tables, and brand elements published on ${brand} are protected by copyright and intellectual property laws. You may share links to our articles or quote brief excerpts with clear attribution and a link back to the original page.</p>
+
+            <h2>3. User Responsibilities</h2>
+            <p>Visitors agree not to misuse site forms, attempt unauthorized access to administrative interfaces, scrape content automatically for commercial republication, or submit unlawful or spam communications.</p>
+
+            <h2>4. External Links &amp; Third-Party Merchants</h2>
+            <p>${brand} links to external public health resources and third-party merchant websites. We do not control the availability, pricing, shipping, or product formulations of external merchants.</p>
+
+            <h2>5. Limitation of Liability</h2>
+            <p>To the fullest extent permitted by law, ${brand} and its contributors shall not be liable for any direct, indirect, incidental, or consequential damages resulting from reliance on informational content published on this website.</p>
+          `
+        },
+        'medical-disclaimer': {
+          title: 'Medical Disclaimer',
+          subtitle: 'Important notice regarding the educational scope of all health and wellness content.',
+          breadcrumb: 'Medical Disclaimer',
+          body: `
+            <blockquote>
+              The content provided on ${brand} is strictly for general educational and informational purposes only and does not constitute medical advice, clinical diagnosis, or treatment.
+            </blockquote>
+
+            <h2>No Doctor-Patient Relationship</h2>
+            <p>Reading articles, guides, or product reviews on ${brand}, or communicating with our editorial team via email, does not establish a doctor-patient or healthcare provider-client relationship.</p>
+
+            <h2>Consult Qualified Healthcare Professionals</h2>
+            <p>Always seek the advice of your physician, registered dietitian, pharmacist, or other qualified healthcare provider with any questions you may have regarding a medical condition, prescription medication, dietary change, exercise program, or dietary supplement.</p>
+
+            <h2>Emergency Situations</h2>
+            <p>Never disregard professional medical advice or delay seeking urgent care because of something you have read on this website. If you believe you may have a medical emergency, contact your local emergency services immediately.</p>
+          `
+        },
+        'affiliate-disclosure': {
+          title: 'Affiliate Disclosure',
+          subtitle: 'Complete transparency on how affiliate partnerships support our free editorial content.',
+          breadcrumb: 'Affiliate Disclosure',
+          body: `
+            <h2>How ${brand} Is Funded</h2>
+            <p>${brand} is committed to keeping our wellness articles and buyer guides freely accessible without paywalls. To support editorial research, hosting, and content maintenance, we participate in select affiliate marketing programs.</p>
+
+            <h2>What Affiliate Links Mean for You</h2>
+            <p>Some outbound product links on this website are affiliate links (marked with <code>rel="sponsored"</code> in our HTML code). When you click one of these links and make a qualifying purchase on the merchant's website, ${brand} may earn a referral commission—<strong>at zero additional cost to you</strong>.</p>
+
+            <h2>Our Editorial Independence Promise</h2>
+            <ul>
+              <li>Affiliate commissions never influence which products we critique or the limitations we highlight.</li>
+              <li>We never fabricate customer testimonials, clinical trial outcomes, or ingredient claims.</li>
+              <li>We encourage readers to compare options, verify labels directly on manufacturer websites, and consult healthcare professionals before purchasing supplements.</li>
+            </ul>
+          `
+        },
+        'editorial-policy': {
+          title: 'Editorial Policy',
+          subtitle: 'Our standards for research, source evaluation, product reviews, and content updates.',
+          breadcrumb: 'Editorial Policy',
+          body: `
+            <h2>1. How Articles Are Researched</h2>
+            <p>Every guide on ${brand} begins with a clear reader question. Our writers review consensus guidelines from peer-reviewed medical journals, academic nutrition institutions, and public health agencies before drafting structured, accessible explanations.</p>
+
+            <h2>2. Source Evaluation Hierarchy</h2>
+            <p>We prioritize systematic reviews, meta-analyses, randomized controlled trials, and official statements from organizations such as the National Institutes of Health (NIH), World Health Organization (WHO), and Centers for Disease Control and Prevention (CDC). Anonymous forums or unverified marketing blogs are never used as factual evidence.</p>
+
+            <h2>3. How Product Reviews Are Created</h2>
+            <p>Our product evaluations examine publicly verifiable criteria: active ingredient forms and dosages, presence of third-party quality certifications, allergen disclosures, realistic scientific support, and transparent pricing/refund terms.</p>
+
+            <h2>4. Content Updates &amp; Corrections Policy</h2>
+            <p>Health science evolves. Each article displays both its original publication date and its most recent review date. If a reader or researcher brings a factual discrepancy to our attention via our <a href="#contact">Contact page</a>, our editorial team investigates promptly and updates the article transparently.</p>
+          `
+        }
+      };
+
+      const page = pages[pageKey] || pages['about'];
+      updateSeoHead({
+        title: page.title,
+        description: page.subtitle,
+        path: pageKey
+      });
+      updateBreadcrumbs([
+        { label: 'Home', href: '#home' },
+        { label: page.breadcrumb, href: `#${pageKey}` }
+      ]);
+
+      return `
+        <section class="py-12 sm:py-16">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <header class="mb-10">
+              <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">${brand} Standards</span>
+              <h1 class="font-editorial text-3xl sm:text-5xl font-bold text-forest mt-2">${escapeHtml(page.title)}</h1>
+              <p class="text-base sm:text-lg text-slate-600 mt-3 leading-relaxed">${escapeHtml(page.subtitle)}</p>
+            </header>
+            <div class="bg-white rounded-3xl p-6 sm:p-10 border border-sage-light shadow-xs editorial-prose">
+              ${page.body}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderContactPageView() {
+      const brand = escapeHtml(appState.config.brandName);
+      const email = escapeHtml(appState.config.contactEmail);
+      const location = escapeHtml(appState.config.businessLocation);
+
+      updateSeoHead({
+        title: 'Contact Us',
+        description: `Get in touch with the ${brand} editorial team for article feedback, correction requests, or partnership inquiries.`,
+        path: 'contact'
+      });
+      updateBreadcrumbs([
+        { label: 'Home', href: '#home' },
+        { label: 'Contact Us', href: '#contact' }
+      ]);
+
+      return `
+        <section class="py-12 sm:py-16">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-10">
+              <span class="text-xs font-bold uppercase tracking-widest text-amberAccent-dark">Reader &amp; Editorial Desk</span>
+              <h1 class="font-editorial text-3xl sm:text-5xl font-bold text-forest mt-2">Contact ${brand}</h1>
+              <p class="text-base text-slate-600 mt-3 leading-relaxed">
+                Have a question about an article, a source correction suggestion, or an editorial partnership inquiry? Send us a message below.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+              <!-- Contact Info Sidebar -->
+              <div class="lg:col-span-5 space-y-6">
+                <div class="bg-forest text-white rounded-3xl p-8 space-y-6 shadow-md">
+                  <h2 class="font-editorial text-2xl font-bold">Editorial Correspondence</h2>
+                  <p class="text-sm text-sage-light leading-relaxed">
+                    Please note that our editorial team cannot provide personalized medical advice, diagnose symptoms, or recommend individual supplement dosages.
+                  </p>
+                  <div class="space-y-4 text-sm pt-2">
+                    <div class="flex items-start gap-3">
+                      <i data-lucide="mail" class="w-5 h-5 text-amberAccent shrink-0 mt-0.5"></i>
+                      <div>
+                        <p class="text-xs text-sage-light uppercase tracking-wider">Editorial Email</p>
+                        <p class="font-semibold">${email}</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                      <i data-lucide="building-2" class="w-5 h-5 text-amberAccent shrink-0 mt-0.5"></i>
+                      <div>
+                        <p class="text-xs text-sage-light uppercase tracking-wider">Operations</p>
+                        <p class="font-semibold">${location}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Validated Contact Form -->
+              <div class="lg:col-span-7">
+                <div class="bg-white rounded-3xl p-6 sm:p-10 border border-sage-light shadow-xs">
+                  <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                      <div>
+                        <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Your Name *</label>
+                        <input id="contact-name" type="text" required placeholder="Jane Doe" class="w-full px-4 py-3 rounded-xl bg-beige border border-sage-light text-sm focus:outline-none focus:border-forest" />
+                      </div>
+                      <div>
+                        <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Email Address *</label>
+                        <input id="contact-email" type="email" required placeholder="jane@example.com" class="w-full px-4 py-3 rounded-xl bg-beige border border-sage-light text-sm focus:outline-none focus:border-forest" />
+                      </div>
+                    </div>
+
+                    <div>
+                      <label for="contact-subject" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Subject *</label>
+                      <select id="contact-subject" required class="w-full px-4 py-3 rounded-xl bg-beige border border-sage-light text-sm focus:outline-none focus:border-forest">
+                        <option value="General Wellness Question">General Editorial Question</option>
+                        <option value="Article Correction / Source Feedback">Article Correction / Source Feedback</option>
+                        <option value="Product Review Inquiry">Product Review Inquiry</option>
+                        <option value="Affiliate / Partnership">Affiliate / Partnership</option>
+                      </select>
+                    </div>
+
+                    <div>
+                      <label for="contact-message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Message *</label>
+                      <textarea id="contact-message" rows="5" required placeholder="Write your message here..." class="w-full px-4 py-3 rounded-xl bg-beige border border-sage-light text-sm focus:outline-none focus:border-forest"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-forest hover:bg-forest-light text-white font-bold text-sm transition shadow-md">
+                      <span>Send Message</span>
+                      <i data-lucide="send" class="w-4 h-4"></i>
+                    </button>
+
+                    <div id="contact-feedback" class="hidden p-4 rounded-xl bg-sage-muted border border-sage-light text-sm text-forest"></div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /*************************************************************************
+     * 9. INTERACTIVE HANDLERS (Forms, Search, Navigation, Scroll)
+     *************************************************************************/
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('newsletter-email');
+      const email = input.value.trim();
+      if (!email) return;
+
+      const endpoint = (appState.config.newsletterActionUrl || '').trim();
+      if (endpoint) {
+        // Real configured email service endpoint
+        window.open(`${endpoint}?EMAIL=${encodeURIComponent(email)}`, '_blank', 'noopener,noreferrer');
+        showToast('Redirecting to your configured email provider to confirm subscription.', 'success');
+        input.value = '';
+      } else {
+        showToast('No live email service endpoint is connected yet. Open Site Studio to add your Mailchimp/ConvertKit URL.', 'info');
+      }
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const subject = document.getElementById('contact-subject').value;
+      const message = document.getElementById('contact-message').value.trim();
+
+      const feedback = document.getElementById('contact-feedback');
+      const mailtoHref = `mailto:${encodeURIComponent(appState.config.contactEmail)}?subject=${encodeURIComponent('[' + appState.config.brandName + '] ' + subject)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
+
+      feedback.classList.remove('hidden');
+      feedback.innerHTML = `
+        <p class="font-semibold mb-1">Thank you, ${escapeHtml(name)}. Your message is formatted and ready.</p>
+        <p class="text-xs text-slate-600 mb-3">Because this static build runs without a backend mail server, click below to dispatch via your email client or copy your message directly:</p>
+        <a href="${mailtoHref}" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-forest text-white text-xs font-semibold hover:bg-forest-light transition">
+          <span>Open in Email App (${escapeHtml(appState.config.contactEmail)})</span>
+        </a>
+      `;
+      showToast('Message prepared for email dispatch.', 'success');
+    }
+
+    function navigateToCategory(catId) {
+      appState.selectedCategory = catId;
+      window.location.hash = '#articles';
+    }
+
+    function selectArticleCategory(catId) {
+      appState.selectedCategory = catId;
+      renderRoute();
+    }
+
+    function filterArticlesByQuery(q) {
+      appState.articleSearchQuery = q;
+      renderRoute();
+    }
+
+    function resetArticleFilters() {
+      appState.selectedCategory = 'all';
+      appState.articleSearchQuery = '';
+      renderRoute();
+    }
+
+    function scrollToArticleSection(id) {
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function copyCurrentShareLink() {
+      const url = window.location.href;
+      const tempInput = document.createElement('input');
+      tempInput.value = url;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast('Article link copied to clipboard!', 'success');
+    }
+
+    // Mobile menu controls
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    }
+
+    // Global Live Search Modal
+    function openSearchModal() {
+      const modal = document.getElementById('search-modal');
+      modal.classList.remove('hidden');
+      const input = document.getElementById('global-search-input');
+      input.value = '';
+      handleGlobalSearch('');
+      setTimeout(() => input.focus(), 50);
+    }
+
+    function closeSearchModal() {
+      document.getElementById('search-modal').classList.add('hidden');
+    }
+
+    function handleGlobalSearch(query) {
+      const resultsBox = document.getElementById('global-search-results');
+      const q = query.trim().toLowerCase();
+      if (!q) {
+        resultsBox.innerHTML = `<p class="text-sm text-slate-500 text-center py-6">Start typing to search across ${appState.articles.length} articles, ${CATEGORIES.length} categories, and ${appState.reviews.length} product reviews.</p>`;
+        return;
+      }
+
+      const matchedArticles = appState.articles.filter(a =>
+        a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q)
+      );
+      const matchedReviews = appState.reviews.filter(r =>
+        r.productName.toLowerCase().includes(q) || r.shortOverview.toLowerCase().includes(q)
+      );
+
+      if (matchedArticles.length === 0 && matchedReviews.length === 0) {
+        resultsBox.innerHTML = `<p class="text-sm text-slate-500 text-center py-6">No matching articles or reviews found for "${escapeHtml(query)}".</p>`;
+        return;
+      }
+
+      let html = '';
+      if (matchedArticles.length > 0) {
+        html += `<p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-1">Articles (${matchedArticles.length})</p>`;
+        html += matchedArticles.map(a => `
+          <a href="#article/${encodeURIComponent(a.slug)}" onclick="closeSearchModal()" class="block p-3.5 rounded-xl bg-white hover:bg-sage-muted border border-sage-light transition">
+            <p class="font-editorial font-bold text-forest text-sm">${escapeHtml(a.title)}</p>
+            <p class="text-xs text-slate-600 line-clamp-1 mt-0.5">${escapeHtml(a.excerpt)}</p>
+          </a>
+        `).join('');
+      }
+      if (matchedReviews.length > 0) {
+        html += `<p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-1 pt-2">Product Reviews (${matchedReviews.length})</p>`;
+        html += matchedReviews.map(r => `
+          <a href="#review/${encodeURIComponent(r.slug)}" onclick="closeSearchModal()" class="block p-3.5 rounded-xl bg-white hover:bg-sage-muted border border-sage-light transition">
+            <p class="font-editorial font-bold text-forest text-sm">${escapeHtml(r.productName)}</p>
+            <p class="text-xs text-slate-600 line-clamp-1 mt-0.5">${escapeHtml(r.shortOverview)}</p>
+          </a>
+        `).join('');
+      }
+      resultsBox.innerHTML = html;
+    }
+
+    /*************************************************************************
+     * 10. PUBLISHER CMS & AFFILIATE STUDIO MODAL
+     *************************************************************************/
+    let activeCmsTab = 'brand';
+
+    function openCmsModal(tab = 'brand') {
+      activeCmsTab = tab;
+      document.getElementById('cms-modal').classList.remove('hidden');
+      switchCmsTab(tab);
+    }
+
+    function closeCmsModal() {
+      document.getElementById('cms-modal').classList.add('hidden');
+    }
+
+    function switchCmsTab(tab) {
+      activeCmsTab = tab;
+      document.querySelectorAll('.cms-tab-btn').forEach(btn => {
+        const isSelected = btn.getAttribute('data-cms-tab') === tab;
+        btn.className = `cms-tab-btn px-4 py-3 text-sm font-semibold border-b-2 whitespace-nowrap transition ${
+          isSelected ? 'border-forest text-forest' : 'border-transparent text-slate-600 hover:text-forest'
+        }`;
+      });
+
+      const container = document.getElementById('cms-tab-content');
+      if (tab === 'brand') {
+        container.innerHTML = `
+          <form onsubmit="saveBrandSettings(event)" class="space-y-6 max-w-2xl">
+            <div>
+              <h3 class="font-editorial text-xl font-bold text-forest">Brand Identity &amp; Integrations</h3>
+              <p class="text-sm text-slate-600">Customize your website name, domain for canonical SEO tags, and email newsletter service URL.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Website Brand Name</label>
+                <input id="cms-brand-name" type="text" required value="${escapeHtml(appState.config.brandName)}" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Header Tagline</label>
+                <input id="cms-tagline" type="text" required value="${escapeHtml(appState.config.tagline)}" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Production Domain URL (for SEO Sitemap)</label>
+                <input id="cms-domain" type="url" required value="${escapeHtml(appState.config.siteDomain)}" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Editorial Contact Email</label>
+                <input id="cms-email" type="email" required value="${escapeHtml(appState.config.contactEmail)}" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Real Email Marketing Service Endpoint (Optional)</label>
+              <input id="cms-newsletter-url" type="url" placeholder="https://your-list.us1.list-manage.com/subscribe/post..." value="${escapeHtml(appState.config.newsletterActionUrl)}" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+              <p class="text-xs text-slate-500 mt-1">Paste your Mailchimp, ConvertKit, Brevo, or Buttondown subscription URL so the homepage form connects to a real provider.</p>
+            </div>
+
+            <div class="flex items-center gap-3 pt-2">
+              <button type="submit" class="px-6 py-3 rounded-xl bg-forest text-white font-semibold text-sm hover:bg-forest-light transition">Save Brand Settings</button>
+              <button type="button" onclick="resetDemoData()" class="px-4 py-3 rounded-xl border border-sage-light text-slate-600 text-xs font-semibold hover:bg-beige transition">Reset All Defaults</button>
+            </div>
+          </form>
+        `;
+      } else if (tab === 'articles') {
+        container.innerHTML = `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <form onsubmit="publishNewArticle(event)" class="lg:col-span-7 space-y-4">
+              <h3 class="font-editorial text-xl font-bold text-forest">Publish New Wellness Article</h3>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Category</label>
+                  <select id="new-art-cat" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm">
+                    ${CATEGORIES.map(c => `<option value="${c.id}">${escapeHtml(c.name)}</option>`).join('')}
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Article Template</label>
+                  <select id="new-art-template" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm">
+                    <option value="Health & Wellness Guide">1. Health and Wellness Guide</option>
+                    <option value="Nutrition Article">2. Nutrition Article</option>
+                    <option value="Fitness & Lifestyle Article">3. Fitness and Lifestyle Article</option>
+                    <option value="Supplement Review">4. Supplement Review</option>
+                    <option value="Product Comparison">5. Product Comparison</option>
+                    <option value="Frequently Asked Questions">6. Frequently Asked Questions</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">H1 Article Title *</label>
+                <input id="new-art-title" type="text" required placeholder="e.g., Practical Ways to Increase Daily Dietary Fiber" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Meta Excerpt / Summary *</label>
+                <textarea id="new-art-excerpt" rows="2" required placeholder="Concise summary for article cards and SEO meta description..." class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm"></textarea>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Article Sections (Use ## for H2 headings)</label>
+                <textarea id="new-art-body" rows="6" required placeholder="Write introductory paragraph...&#10;&#10;## Key Evidence-Based Takeaways&#10;Explain practical steps clearly..." class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm font-mono"></textarea>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Author Name</label>
+                  <input id="new-art-author" type="text" value="Claire Bennett, M.A." class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Credible Source URL</label>
+                  <input id="new-art-ref" type="url" value="https://www.nih.gov/" class="w-full px-3.5 py-2.5 rounded-xl bg-beige border border-sage-light text-sm" />
+                </div>
+              </div>
+
+              <button type="submit" class="px-6 py-3 rounded-xl bg-forest text-white font-semibold text-sm hover:bg-forest-light transition">
+                Publish Article Now
+              </button>
+            </form>
+
+            <div class="lg:col-span-5 space-y-3">
+              <h4 class="font-editorial text-base font-bold text-forest">Published Articles (${appState.articles.length})</h4>
+              <div class="space-y-2.5 max-h-96 overflow-y-auto pr-1">
+                ${appState.articles.map(art => `
+                  <div class="p-3.5 rounded-xl bg-beige border border-sage-light flex items-start justify-between gap-3">
+                    <div>
+                      <p class="font-semibold text-xs text-forest leading-snug">${escapeHtml(art.title)}</p>
+                      <p class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(art.templateType)} &bull; ${escapeHtml(art.updatedDate)}</p>
+                    </div>
+                    <a href="#article/${encodeURIComponent(art.slug)}" onclick="closeCmsModal()" class="text-xs font-semibold text-forest underline shrink-0">View</a>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (tab === 'affiliates') {
+        container.innerHTML = `
+          <div class="space-y-6">
+            <div>
+              <h3 class="font-editorial text-xl font-bold text-forest">Affiliate Product &amp; Link Manager</h3>
+              <p class="text-sm text-slate-600">Replace product placeholders with verified product names, prices, and your real affiliate URLs (automatically rendered with <code>rel="sponsored noopener noreferrer"</code>).</p>
+            </div>
+
+            <div class="space-y-6">
+              ${appState.reviews.map((rev, idx) => `
+                <div class="p-5 rounded-2xl bg-beige border border-sage-light space-y-4">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold uppercase tracking-wider text-forest">Product #${idx + 1}</span>
+                    <a href="#review/${encodeURIComponent(rev.slug)}" onclick="closeCmsModal()" class="text-xs font-semibold text-forest underline">Preview Review Page</a>
+                  </div>
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                      <label class="block text-xs font-bold text-slate-600 mb-1">Product Name</label>
+                      <input id="rev-name-${idx}" type="text" value="${escapeHtml(rev.productName)}" class="w-full px-3 py-2 rounded-xl bg-white border border-sage-light text-sm" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-bold text-slate-600 mb-1">Verified Price Display</label>
+                      <input id="rev-price-${idx}" type="text" value="${escapeHtml(rev.priceDisplay)}" class="w-full px-3 py-2 rounded-xl bg-white border border-sage-light text-sm" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-bold text-slate-600 mb-1">Affiliate Destination URL</label>
+                      <input id="rev-url-${idx}" type="url" placeholder="https://partner-merchant.com/?ref=your-id" value="${escapeHtml(rev.affiliateUrl)}" class="w-full px-3 py-2 rounded-xl bg-white border border-sage-light text-sm" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-bold text-slate-600 mb-1">Button Label</label>
+                      <input id="rev-cta-${idx}" type="text" value="${escapeHtml(rev.ctaLabel)}" class="w-full px-3 py-2 rounded-xl bg-white border border-sage-light text-sm" />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-600 mb-1">Short Overview</label>
+                    <input id="rev-overview-${idx}" type="text" value="${escapeHtml(rev.shortOverview)}" class="w-full px-3 py-2 rounded-xl bg-white border border-sage-light text-sm" />
+                  </div>
+                  <button type="button" onclick="saveAffiliateProduct(${idx})" class="px-4 py-2 rounded-xl bg-forest text-white text-xs font-semibold hover:bg-forest-light transition">
+                    Save Product #${idx + 1} Changes
+                  </button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (tab === 'seo') {
+        const domain = (appState.config.siteDomain || 'https://verdawell-example.com').replace(/\/$/, '');
+        const staticPaths = ['', 'articles', 'reviews', 'about', 'contact', 'privacy-policy', 'terms', 'medical-disclaimer', 'affiliate-disclosure', 'editorial-policy'];
+        const articlePaths = appState.articles.map(a => `article/${a.slug}`);
+        const reviewPaths = appState.reviews.map(r => `review/${r.slug}`);
+        const allUrls = [...staticPaths, ...articlePaths, ...reviewPaths];
+
+        const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allUrls.map(p => `  <url>\n    <loc>${domain}/${p}</loc>\n    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>\n  </url>`).join('\n')}\n</urlset>`;
+
+        const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${domain}/sitemap.xml`;
+
+        container.innerHTML = `
+          <div class="space-y-6">
+            <div>
+              <h3 class="font-editorial text-xl font-bold text-forest">SEO Readiness: XML Sitemap &amp; Robots.txt</h3>
+              <p class="text-sm text-slate-600">Automatically generated from your active pages, articles, and product reviews for Google Search Console submission.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="text-xs font-bold uppercase text-forest">sitemap.xml (${allUrls.length} URLs)</label>
+                  <button type="button" onclick="downloadTextFile('sitemap.xml', document.getElementById('seo-sitemap-box').value)" class="text-xs font-semibold text-forest underline">Download sitemap.xml</button>
+                </div>
+                <textarea id="seo-sitemap-box" rows="12" readonly class="w-full p-3.5 rounded-xl bg-beige border border-sage-light text-xs font-mono">${escapeHtml(sitemapXml)}</textarea>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="text-xs font-bold uppercase text-forest">robots.txt</label>
+                  <button type="button" onclick="downloadTextFile('robots.txt', document.getElementById('seo-robots-box').value)" class="text-xs font-semibold text-forest underline">Download robots.txt</button>
+                </div>
+                <textarea id="seo-robots-box" rows="12" readonly class="w-full p-3.5 rounded-xl bg-beige border border-sage-light text-xs font-mono">${escapeHtml(robotsTxt)}</textarea>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      lucide.createIcons();
+    }
+
+    function saveBrandSettings(e) {
+      e.preventDefault();
+      appState.config.brandName = document.getElementById('cms-brand-name').value.trim() || 'VerdaWell';
+      appState.config.tagline = document.getElementById('cms-tagline').value.trim() || 'Science-Conscious Wellness';
+      appState.config.siteDomain = document.getElementById('cms-domain').value.trim() || 'https://verdawell-example.com';
+      appState.config.contactEmail = document.getElementById('cms-email').value.trim() || 'editorial@verdawell-example.com';
+      appState.config.newsletterActionUrl = document.getElementById('cms-newsletter-url').value.trim();
+
+      saveState();
+      syncBrandIdentity();
+      renderRoute();
+      showToast('Brand settings and integrations updated!', 'success');
+    }
+
+    function publishNewArticle(e) {
+      e.preventDefault();
+      const catId = document.getElementById('new-art-cat').value;
+      const templateType = document.getElementById('new-art-template').value;
+      const title = document.getElementById('new-art-title').value.trim();
+      const excerpt = document.getElementById('new-art-excerpt').value.trim();
+      const rawBody = document.getElementById('new-art-body').value.trim();
+      const authorName = document.getElementById('new-art-author').value.trim() || 'Editorial Researcher';
+      const refUrl = document.getElementById('new-art-ref').value.trim() || 'https://www.nih.gov/';
+
+      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') + '-' + Date.now().toString().slice(-4);
+      const cat = getCategoryById(catId);
+
+      // Convert simple markdown-like ## headings & paragraphs into clean HTML
+      const contentHtml = rawBody.split(/\n\n+/).map(block => {
+        const trimmed = block.trim();
+        if (trimmed.startsWith('## ')) {
+          const headingText = trimmed.replace(/^##\s+/, '');
+          const hid = headingText.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+          return `<h2 id="${hid}">${escapeHtml(headingText)}</h2>`;
+        }
+        return `<p>${escapeHtml(trimmed)}</p>`;
+      }).join('\n');
+
+      const today = new Date().toISOString().split('T')[0];
+      const newArticle = {
+        id: slug,
+        slug,
+        templateType,
+        categoryId: catId,
+        title,
+        excerpt,
+        featuredImage: cat.image,
+        imageAlt: title,
+        author: {
+          name: authorName,
+          role: 'Health & Wellness Editorial Contributor (Non-Clinical)',
+          bio: 'Researches and writes accessible, evidence-conscious wellness guides.'
+        },
+        publishedDate: today,
+        updatedDate: today,
+        readTime: '5 min read',
+        contentHtml,
+        faqs: [
+          {
+            q: 'Where can I learn more about this topic?',
+            a: 'Review the primary public health references cited below and consult a qualified healthcare professional for personalized guidance.'
+          }
+        ],
+        references: [
+          { label: 'Primary Reference Source', url: refUrl }
+        ]
+      };
+
+      appState.articles.unshift(newArticle);
+      saveState();
+      closeCmsModal();
+      window.location.hash = `#article/${slug}`;
+      showToast('New wellness article published!', 'success');
+    }
+
+    function saveAffiliateProduct(idx) {
+      const rev = appState.reviews[idx];
+      if (!rev) return;
+      rev.productName = document.getElementById(`rev-name-${idx}`).value.trim() || rev.productName;
+      rev.priceDisplay = document.getElementById(`rev-price-${idx}`).value.trim() || rev.priceDisplay;
+      rev.affiliateUrl = document.getElementById(`rev-url-${idx}`).value.trim();
+      rev.ctaLabel = document.getElementById(`rev-cta-${idx}`).value.trim() || 'Check Official Site';
+      rev.shortOverview = document.getElementById(`rev-overview-${idx}`).value.trim() || rev.shortOverview;
+      rev.lastUpdated = new Date().toISOString().split('T')[0];
+
+      saveState();
+      renderRoute();
+      showToast(`Saved updates for ${rev.productName}`, 'success');
+    }
+
+    function downloadTextFile(filename, content) {
+      const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast(`Downloaded ${filename}`, 'success');
+    }
+
+    function resetDemoData() {
+      localStorage.removeItem(STORAGE_KEYS.CONFIG);
+      localStorage.removeItem(STORAGE_KEYS.ARTICLES);
+      localStorage.removeItem(STORAGE_KEYS.REVIEWS);
+      appState.config = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+      appState.articles = JSON.parse(JSON.stringify(DEFAULT_ARTICLES));
+      appState.reviews = JSON.parse(JSON.stringify(DEFAULT_REVIEWS));
+      syncBrandIdentity();
+      switchCmsTab('brand');
+      renderRoute();
+      showToast('Site content reset to original defaults.', 'info');
+    }
+
+    /*************************************************************************
+     * 11. CLIENT-SIDE HASH ROUTER & INITIALIZATION
+     *************************************************************************/
+    function renderRoute() {
+      const hash = (window.location.hash || '#home').replace(/^#/, '');
+      const root = document.getElementById('app-root');
+
+      // Highlight active top nav link
+      document.querySelectorAll('.nav-link').forEach(link => {
+        const navKey = link.getAttribute('data-nav');
+        const isActive = hash === navKey || (hash === '' && navKey === 'home') ||
+          (hash.startsWith('article/') && navKey === 'articles') ||
+          (hash.startsWith('review/') && navKey === 'reviews');
+        link.classList.toggle('text-forest', isActive);
+        link.classList.toggle('font-bold', isActive);
+      });
+
+      if (hash === '' || hash === 'home') {
+        root.innerHTML = renderHomeView();
+      } else if (hash === 'articles') {
+        root.innerHTML = renderArticlesHubView();
+      } else if (hash.startsWith('article/')) {
+        const slug = decodeURIComponent(hash.slice('article/'.length));
+        root.innerHTML = renderSingleArticleView(slug);
+      } else if (hash === 'reviews') {
+        root.innerHTML = renderReviewsHubView();
+      } else if (hash.startsWith('review/')) {
+        const slug = decodeURIComponent(hash.slice('review/'.length));
+        root.innerHTML = renderSingleReviewView(slug);
+      } else if (hash === 'contact') {
+        root.innerHTML = renderContactPageView();
+      } else if (['about', 'privacy-policy', 'terms', 'medical-disclaimer', 'affiliate-disclosure', 'editorial-policy'].includes(hash)) {
+        root.innerHTML = renderStaticEditorialPage(hash);
+      } else {
+        root.innerHTML = renderHomeView();
+      }
+
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      lucide.createIcons();
+    }
+
+    // Keyboard ESC to close modals
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeSearchModal();
+        closeCmsModal();
+        closeMobileMenu();
+      }
+    });
+
+    window.addEventListener('hashchange', renderRoute);
+
+    window.addEventListener('DOMContentLoaded', () => {
+      syncBrandIdentity();
+      populateStaticMenus();
+      renderRoute();
+    });
+  </script>
+</body>
+</html>
