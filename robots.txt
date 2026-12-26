@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-# After deployment, add: Sitemap: https://YOUR-DOMAIN/sitemap.xml
+
+Sitemap: https://xavieramido58-stack.github.io/health-wellness-website/sitemap.xml
