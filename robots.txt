@@ -1,4 +1,6 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://xavieramido58-stack.github.io/health-wellness-website/sitemap.xml
+Sitemap: https://health-wellness-website.xavierhenriques602.workers.dev/sitemap.xml
+
