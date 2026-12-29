@@ -1,5 +1,4 @@
 
-  
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "health-wellness-website",
@@ -12,5 +11,6 @@
     "enabled": true
   }
 }
+
 
 
